@@ -1,0 +1,4 @@
+# The assistant itself needs NO third-party packages: it uses only the Python standard library (Python 3.9 or newer).
+#
+# To run the tests with pytest as well as with `python -m unittest`, install the development requirements:
+#     pip install -r requirements-dev.txt

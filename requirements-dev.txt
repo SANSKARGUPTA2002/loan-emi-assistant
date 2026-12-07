@@ -1,0 +1,3 @@
+-r requirements.txt
+# Optional: the suite runs with plain `python -m unittest discover -s tests -t .`; pytest just gives nicer output.
+pytest>=7.0
