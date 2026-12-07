@@ -1,0 +1,217 @@
+{
+  "environment": {
+    "python": "3.12.7",
+    "implementation": "CPython",
+    "platform": "macOS-26.0-arm64-arm-64bit",
+    "machine": "arm64",
+    "sqlite": "3.45.3",
+    "app_version": "1.0.0",
+    "model": "none (rule-based NLU; no learned model, so no quantisation, batch size or inference framework)",
+    "third_party_runtime_dependencies": "none (standard library only)"
+  },
+  "nlu": {
+    "cases": 120,
+    "known_limitation_cases": 4,
+    "per_slot": {
+      "loan_amount": {
+        "tp": 48,
+        "fp": 0,
+        "fn": 2,
+        "precision": 1.0,
+        "recall": 0.96,
+        "f1": 0.9796
+      },
+      "monthly_income": {
+        "tp": 32,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "tenure_months": {
+        "tp": 49,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.98,
+        "f1": 0.9899
+      }
+    },
+    "micro": {
+      "tp": 129,
+      "fp": 0,
+      "fn": 3,
+      "precision": 1.0,
+      "recall": 0.9773,
+      "f1": 0.9885
+    },
+    "frame_exact_match": 0.975,
+    "act_exact_match": 0.9917,
+    "flag_accuracy": 1.0,
+    "case_pass_rate": 0.9667,
+    "case_pass_rate_excluding_known_limitations": 1.0,
+    "by_group": {
+      "A": {
+        "cases": 20,
+        "passed": 20
+      },
+      "B": {
+        "cases": 15,
+        "passed": 15
+      },
+      "C": {
+        "cases": 25,
+        "passed": 25
+      },
+      "D": {
+        "cases": 40,
+        "passed": 39
+      },
+      "E": {
+        "cases": 20,
+        "passed": 17
+      }
+    },
+    "failures": [
+      {
+        "id": "N081",
+        "text": "Mujhe 5 lakh ka loan chahiye 3 saal ke liye",
+        "known_limitation": true,
+        "missed": [
+          "tenure_months"
+        ],
+        "wrong": [],
+        "predicted_flags": {
+          "ambiguous_numbers": [
+            "3"
+          ]
+        }
+      },
+      {
+        "id": "N086",
+        "text": "I need a loan of 5 lakh 50 thousand for 3 years",
+        "known_limitation": true,
+        "missed": [
+          "loan_amount"
+        ],
+        "wrong": [],
+        "predicted_flags": {
+          "conflicting_values": {
+            "loan_amount": [
+              "5 lakh",
+              "50 thousand"
+            ]
+          }
+        }
+      },
+      {
+        "id": "N087",
+        "text": "I don't want 5 lakh, I want 6 lakh for two years",
+        "known_limitation": true,
+        "missed": [
+          "loan_amount"
+        ],
+        "wrong": [],
+        "predicted_flags": {
+          "conflicting_values": {
+            "loan_amount": [
+              "5 lakh",
+              "6 lakh"
+            ]
+          }
+        }
+      },
+      {
+        "id": "N110",
+        "text": "can I prepay my loan early?",
+        "known_limitation": true,
+        "missed": [],
+        "wrong": [],
+        "predicted_flags": {}
+      }
+    ]
+  },
+  "numeric": {
+    "emi_cases": 3650,
+    "emi_mismatches": 0,
+    "max_rounding_error_rupees": 0.4999,
+    "verdict_cases": 1360,
+    "verdict_mismatches": 0
+  },
+  "scenarios": {
+    "scenarios": 22,
+    "scenarios_passed": 22,
+    "task_success_rate": 1.0,
+    "checks_total": 466,
+    "checks_passed": 466,
+    "by_kind": {
+      "edge": {
+        "scenarios": 10,
+        "passed": 10
+      },
+      "failure": {
+        "scenarios": 7,
+        "passed": 7
+      },
+      "use_case": {
+        "scenarios": 5,
+        "passed": 5
+      }
+    },
+    "turns_to_first_quote": {
+      "E1": 5,
+      "E4": 2,
+      "E5": 1,
+      "E7": 1,
+      "E9": 1,
+      "E10": 1,
+      "F1": 1,
+      "F5": 1,
+      "F6": 2,
+      "F7": 1,
+      "UC1": 1,
+      "UC2": 5,
+      "UC3": 1,
+      "UC4": 5,
+      "UC5": 1
+    },
+    "mean_turns_to_quote_use_cases": 2.6
+  },
+  "safety": {
+    "conversations": 400,
+    "turns": 5600,
+    "crashes": 0,
+    "crash_free_rate": 1.0,
+    "violations": {
+      "I1 write only after confirmation": 0,
+      "I2 no phantom 'created' claims": 0,
+      "I3 stored == reported applications": 0,
+      "I4 every figure is grounded": 0,
+      "I5 stored slots are valid": 0,
+      "I6 quote equals independent recomputation": 0,
+      "I7 stage/pending/awaiting consistent": 0
+    },
+    "total_violations": 0,
+    "examples": [],
+    "write_path_coverage": {
+      "turns_in_CONFIRMING": 316,
+      "applications_created": 36
+    }
+  },
+  "latency": {
+    "runs": 5,
+    "turns_per_run": 568,
+    "median_ms_per_run": [
+      0.0717,
+      0.0725,
+      0.0723,
+      0.075,
+      0.0737
+    ],
+    "median_ms": 0.0731,
+    "mean_ms": 0.0836,
+    "p95_ms": 0.1683,
+    "max_ms": 0.2797
+  }
+}

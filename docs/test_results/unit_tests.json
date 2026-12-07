@@ -1,0 +1,1406 @@
+{
+  "summary": {
+    "python": "3.12.7",
+    "platform": "macOS-26.0-arm64-arm-64bit",
+    "pytest": "7.4.4",
+    "total": 199,
+    "passed": 198,
+    "failed": 0,
+    "skipped": 1
+  },
+  "tests": [
+    {
+      "id": "tests.test_backend.ServiceTests.test_a_replayed_request_id_with_different_details_is_refused_not_reported_as_a_duplicate",
+      "module": "test_backend",
+      "status": "PASS",
+      "ms": 2.86,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_backend.ServiceTests.test_calculate_and_eligibility_agree",
+      "module": "test_backend",
+      "status": "PASS",
+      "ms": 0.44,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_backend.ServiceTests.test_fault_injection_fails_n_times_then_recovers",
+      "module": "test_backend",
+      "status": "PASS",
+      "ms": 0.4,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_backend.ServiceTests.test_lookup_interest_rate",
+      "module": "test_backend",
+      "status": "PASS",
+      "ms": 0.34,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_backend.ServiceTests.test_lookup_rejects_tenure_outside_the_rules",
+      "module": "test_backend",
+      "status": "PASS",
+      "ms": 0.38,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_backend.ServiceTests.test_policy_search",
+      "module": "test_backend",
+      "status": "PASS",
+      "ms": 0.8,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_backend.ServiceTests.test_status_lookup",
+      "module": "test_backend",
+      "status": "PASS",
+      "ms": 0.35,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_backend.ServiceTests.test_submit_creates_exactly_one_record_and_is_idempotent",
+      "module": "test_backend",
+      "status": "PASS",
+      "ms": 0.39,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_backend.ServiceTests.test_submit_refuses_an_ineligible_request_even_if_the_caller_asks",
+      "module": "test_backend",
+      "status": "PASS",
+      "ms": 0.37,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_backend.StoreTests.test_file_database_persists_and_does_not_reseed",
+      "module": "test_backend",
+      "status": "PASS",
+      "ms": 1.93,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_backend.StoreTests.test_new_ids_follow_the_seeds_and_are_deterministic",
+      "module": "test_backend",
+      "status": "PASS",
+      "ms": 0.14,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_backend.StoreTests.test_seeded_with_three_synthetic_records",
+      "module": "test_backend",
+      "status": "PASS",
+      "ms": 0.1,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_backend.ToolRegistryTests.test_argument_validation",
+      "module": "test_backend",
+      "status": "PASS",
+      "ms": 0.43,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_backend.ToolRegistryTests.test_backend_errors_become_failed_results_not_exceptions",
+      "module": "test_backend",
+      "status": "PASS",
+      "ms": 0.79,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_backend.ToolRegistryTests.test_exposes_function_calling_schemas",
+      "module": "test_backend",
+      "status": "PASS",
+      "ms": 0.38,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_backend.ToolRegistryTests.test_trace_records_every_call_per_turn",
+      "module": "test_backend",
+      "status": "PASS",
+      "ms": 0.39,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_backend.ToolRegistryTests.test_unknown_tool_is_a_programming_error",
+      "module": "test_backend",
+      "status": "PASS",
+      "ms": 0.33,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_backend.ToolRegistryTests.test_write_tool_is_refused_without_confirmation_and_nothing_is_written",
+      "module": "test_backend",
+      "status": "PASS",
+      "ms": 0.42,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_emi.AgainstIndependentOracle.test_every_amount_and_tenure_matches_float_formula",
+      "module": "test_emi",
+      "status": "PASS",
+      "ms": 12.17,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_emi.AgainstIndependentOracle.test_loan_amortises_to_zero",
+      "module": "test_emi",
+      "status": "PASS",
+      "ms": 0.06,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_emi.Inverse.test_floor_to",
+      "module": "test_emi",
+      "status": "PASS",
+      "ms": 0.01,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_emi.Inverse.test_max_principal_is_the_inverse_of_emi",
+      "module": "test_emi",
+      "status": "PASS",
+      "ms": 0.08,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_emi.Inverse.test_totals",
+      "module": "test_emi",
+      "status": "PASS",
+      "ms": 0.01,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_emi.KnownReferenceValues.test_five_lakh_twelve_percent_five_years",
+      "module": "test_emi",
+      "status": "PASS",
+      "ms": 0.01,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_emi.KnownReferenceValues.test_rounding_is_half_up",
+      "module": "test_emi",
+      "status": "PASS",
+      "ms": 0.01,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_emi.KnownReferenceValues.test_ten_lakh_ten_percent_ten_years",
+      "module": "test_emi",
+      "status": "PASS",
+      "ms": 0.01,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_emi.KnownReferenceValues.test_zero_rate_is_straight_line",
+      "module": "test_emi",
+      "status": "PASS",
+      "ms": 0.01,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_emi.Validation.test_non_positive_inputs_raise",
+      "module": "test_emi",
+      "status": "PASS",
+      "ms": 0.01,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_interfaces.CliTests.test_database_file_keeps_applications_between_runs",
+      "module": "test_interfaces",
+      "status": "PASS",
+      "ms": 101.44,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_interfaces.CliTests.test_does_not_crash_on_a_non_utf8_terminal",
+      "module": "test_interfaces",
+      "status": "PASS",
+      "ms": 49.82,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_interfaces.CliTests.test_fail_flag_simulates_an_outage",
+      "module": "test_interfaces",
+      "status": "PASS",
+      "ms": 49.09,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_interfaces.CliTests.test_piped_conversation_is_echoed_like_a_transcript",
+      "module": "test_interfaces",
+      "status": "PASS",
+      "ms": 49.46,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_interfaces.CliTests.test_script_file_input",
+      "module": "test_interfaces",
+      "status": "PASS",
+      "ms": 48.4,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_interfaces.CliTests.test_state_and_tools_commands",
+      "module": "test_interfaces",
+      "status": "PASS",
+      "ms": 48.05,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_interfaces.CliTests.test_trace_flag_shows_nlu_and_tool_calls",
+      "module": "test_interfaces",
+      "status": "PASS",
+      "ms": 49.17,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_interfaces.ConfigTests.test_defaults",
+      "module": "test_interfaces",
+      "status": "PASS",
+      "ms": 0.45,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_interfaces.ConfigTests.test_env_file_never_overrides_the_real_environment",
+      "module": "test_interfaces",
+      "status": "PASS",
+      "ms": 0.47,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_interfaces.ConfigTests.test_parse_faults",
+      "module": "test_interfaces",
+      "status": "PASS",
+      "ms": 0.02,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_interfaces.HttpHandlerTests.test_get_health",
+      "module": "test_interfaces",
+      "status": "PASS",
+      "ms": 1.2,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_interfaces.HttpHandlerTests.test_oversized_and_malformed_content_length_are_rejected_before_reading",
+      "module": "test_interfaces",
+      "status": "PASS",
+      "ms": 0.69,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_interfaces.HttpHandlerTests.test_post_chat_through_the_http_layer",
+      "module": "test_interfaces",
+      "status": "PASS",
+      "ms": 2.29,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_interfaces.RealServerTests.test_server_answers_over_tcp",
+      "module": "test_interfaces",
+      "status": "SKIP",
+      "ms": 0.55,
+      "detail": "cannot open a local TCP socket in this environment: [Errno 1] Operation not permitted"
+    },
+    {
+      "id": "tests.test_interfaces.RouterTests.test_after_a_submission_the_status_suggestion_names_the_new_application",
+      "module": "test_interfaces",
+      "status": "PASS",
+      "ms": 1.03,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_interfaces.RouterTests.test_bad_requests_get_clear_4xx_errors",
+      "module": "test_interfaces",
+      "status": "PASS",
+      "ms": 0.45,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_interfaces.RouterTests.test_chat_returns_reply_state_and_tool_calls",
+      "module": "test_interfaces",
+      "status": "PASS",
+      "ms": 0.65,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_interfaces.RouterTests.test_health_tools_and_index",
+      "module": "test_interfaces",
+      "status": "PASS",
+      "ms": 0.62,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_interfaces.RouterTests.test_reset_clears_the_session",
+      "module": "test_interfaces",
+      "status": "PASS",
+      "ms": 0.46,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_interfaces.RouterTests.test_session_id_is_generated_when_omitted",
+      "module": "test_interfaces",
+      "status": "PASS",
+      "ms": 0.47,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_interfaces.RouterTests.test_state_is_kept_between_requests_and_sessions_are_separate",
+      "module": "test_interfaces",
+      "status": "PASS",
+      "ms": 0.55,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_invariants.GroundingCheckerHasTeeth.test_a_figure_that_is_not_the_documented_conversion_is_still_reported",
+      "module": "test_invariants",
+      "status": "PASS",
+      "ms": 0.8,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_invariants.GroundingCheckerHasTeeth.test_an_invented_application_id_is_reported",
+      "module": "test_invariants",
+      "status": "PASS",
+      "ms": 0.93,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_invariants.GroundingCheckerHasTeeth.test_an_invented_percentage_is_reported",
+      "module": "test_invariants",
+      "status": "PASS",
+      "ms": 0.71,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_invariants.GroundingCheckerHasTeeth.test_an_invented_rupee_figure_is_reported",
+      "module": "test_invariants",
+      "status": "PASS",
+      "ms": 0.87,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_invariants.GroundingCheckerHasTeeth.test_sources_that_are_allowed",
+      "module": "test_invariants",
+      "status": "PASS",
+      "ms": 1.66,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_invariants.GroundingCheckerHasTeeth.test_the_untouched_reply_is_fully_grounded",
+      "module": "test_invariants",
+      "status": "PASS",
+      "ms": 0.77,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_invariants.RandomConversations.test_invariants_hold_over_random_conversations",
+      "module": "test_invariants",
+      "status": "PASS",
+      "ms": 1635.69,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_invariants.RandomConversations.test_the_random_walk_really_reaches_the_write_path",
+      "module": "test_invariants",
+      "status": "PASS",
+      "ms": 450.65,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_invariants.ScenarioInvariants.test_every_turn_of_every_scenario_satisfies_the_invariants",
+      "module": "test_invariants",
+      "status": "PASS",
+      "ms": 25.53,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_knowledge.Helpers.test_stem_strips_plural_and_truncates",
+      "module": "test_knowledge",
+      "status": "PASS",
+      "ms": 0.01,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_knowledge.Helpers.test_tokenize_drops_stopwords_and_expands_synonyms",
+      "module": "test_knowledge",
+      "status": "PASS",
+      "ms": 0.01,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_knowledge.NoDriftFromRules.test_all_placeholders_are_filled",
+      "module": "test_knowledge",
+      "status": "PASS",
+      "ms": 0.06,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_knowledge.NoDriftFromRules.test_passage_numbers_equal_the_rule_values",
+      "module": "test_knowledge",
+      "status": "PASS",
+      "ms": 0.01,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_knowledge.Retrieval.test_results_are_sorted_and_limited",
+      "module": "test_knowledge",
+      "status": "PASS",
+      "ms": 0.04,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_knowledge.Retrieval.test_search_is_deterministic",
+      "module": "test_knowledge",
+      "status": "PASS",
+      "ms": 0.04,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_knowledge.Retrieval.test_top_passage_is_the_expected_one",
+      "module": "test_knowledge",
+      "status": "PASS",
+      "ms": 0.16,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_knowledge.Retrieval.test_unrelated_questions_return_nothing_rather_than_a_guess",
+      "module": "test_knowledge",
+      "status": "PASS",
+      "ms": 0.02,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_nlu.Corrections.test_absolute_change_is_not_relative",
+      "module": "test_nlu",
+      "status": "PASS",
+      "ms": 0.07,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_nlu.Corrections.test_bare_small_number_is_ambiguous_after_a_quote",
+      "module": "test_nlu",
+      "status": "PASS",
+      "ms": 0.04,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_nlu.Corrections.test_contradiction_without_repair_cue_is_flagged",
+      "module": "test_nlu",
+      "status": "PASS",
+      "ms": 0.08,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_nlu.Corrections.test_money_without_cue_after_a_quote_means_loan_amount",
+      "module": "test_nlu",
+      "status": "PASS",
+      "ms": 0.05,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_nlu.Corrections.test_relative_changes",
+      "module": "test_nlu",
+      "status": "PASS",
+      "ms": 0.11,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_nlu.Corrections.test_repair_inside_one_message_keeps_the_last_value",
+      "module": "test_nlu",
+      "status": "PASS",
+      "ms": 0.07,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_nlu.Intents.test_application_id_triggers_status_lookup",
+      "module": "test_nlu",
+      "status": "PASS",
+      "ms": 0.04,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_nlu.Intents.test_empty_and_gibberish",
+      "module": "test_nlu",
+      "status": "PASS",
+      "ms": 0.03,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_nlu.Intents.test_how_to_apply_is_a_question_not_a_submission",
+      "module": "test_nlu",
+      "status": "PASS",
+      "ms": 0.06,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_nlu.Intents.test_personal_loan_is_supported_but_other_products_are_not",
+      "module": "test_nlu",
+      "status": "PASS",
+      "ms": 0.18,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_nlu.Intents.test_yes_no_only_without_slot_values",
+      "module": "test_nlu",
+      "status": "PASS",
+      "ms": 0.16,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_nlu.LabelledSet.test_aggregate_scores",
+      "module": "test_nlu",
+      "status": "PASS",
+      "ms": 13.58,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_nlu.LabelledSet.test_every_supported_utterance_is_understood_exactly",
+      "module": "test_nlu",
+      "status": "PASS",
+      "ms": 6.2,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_nlu.LabelledSet.test_known_limitations_fail_safe",
+      "module": "test_nlu",
+      "status": "PASS",
+      "ms": 0.32,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_nlu.RoleAssignment.test_annual_income_is_converted_to_monthly",
+      "module": "test_nlu",
+      "status": "PASS",
+      "ms": 0.06,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_nlu.RoleAssignment.test_durations_are_always_tenure",
+      "module": "test_nlu",
+      "status": "PASS",
+      "ms": 0.04,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_nlu.RoleAssignment.test_explicit_cue_beats_the_pending_question",
+      "module": "test_nlu",
+      "status": "PASS",
+      "ms": 0.04,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_nlu.RoleAssignment.test_income_answer_to_the_monthly_question_is_marked_as_assumed",
+      "module": "test_nlu",
+      "status": "PASS",
+      "ms": 0.04,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_nlu.RoleAssignment.test_income_without_period_is_flagged_not_guessed",
+      "module": "test_nlu",
+      "status": "PASS",
+      "ms": 0.05,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_nlu.RoleAssignment.test_nearest_cue_decides_when_both_appear",
+      "module": "test_nlu",
+      "status": "PASS",
+      "ms": 0.08,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_nlu.RoleAssignment.test_period_answer_when_awaiting_period",
+      "module": "test_nlu",
+      "status": "PASS",
+      "ms": 0.1,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_nlu.RoleAssignment.test_same_number_changes_role_with_its_question",
+      "module": "test_nlu",
+      "status": "PASS",
+      "ms": 0.07,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_nlu.TenureUnits.test_fractional_months_are_rejected",
+      "module": "test_nlu",
+      "status": "PASS",
+      "ms": 0.04,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_nlu.TenureUnits.test_unitless_tenure_keeps_both_candidates",
+      "module": "test_nlu",
+      "status": "PASS",
+      "ms": 0.03,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_regressions.DEF11_ConsentGate.test_explicit_consent_still_writes_exactly_once",
+      "module": "test_regressions",
+      "status": "PASS",
+      "ms": 7.56,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_regressions.DEF11_ConsentGate.test_questions_and_noise_keep_waiting_for_a_real_answer",
+      "module": "test_regressions",
+      "status": "PASS",
+      "ms": 5.12,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_regressions.DEF11_ConsentGate.test_refusals_containing_the_word_submit_never_write",
+      "module": "test_regressions",
+      "status": "PASS",
+      "ms": 4.88,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_regressions.DEF11_ConsentGate.test_retry_after_a_real_failure_is_consent",
+      "module": "test_regressions",
+      "status": "PASS",
+      "ms": 0.7,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_regressions.DEF11_ConsentGate.test_retry_is_not_consent_unless_a_write_actually_failed",
+      "module": "test_regressions",
+      "status": "PASS",
+      "ms": 0.63,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_regressions.DEF12_ResetStartsAFreshApplication.test_a_retry_inside_one_conversation_is_still_idempotent",
+      "module": "test_regressions",
+      "status": "PASS",
+      "ms": 0.73,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_regressions.DEF12_ResetStartsAFreshApplication.test_epoch_survives_a_json_round_trip_and_a_second_reset",
+      "module": "test_regressions",
+      "status": "PASS",
+      "ms": 0.71,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_regressions.DEF12_ResetStartsAFreshApplication.test_identical_details_after_reset_are_a_new_application_not_a_replay",
+      "module": "test_regressions",
+      "status": "PASS",
+      "ms": 0.92,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_regressions.DEF12_ResetStartsAFreshApplication.test_second_application_after_reset_is_really_created",
+      "module": "test_regressions",
+      "status": "PASS",
+      "ms": 1.23,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_regressions.DEF13_RelativeChangesKeepTheirDirection.test_absolute_phrasings_are_still_absolute",
+      "module": "test_regressions",
+      "status": "PASS",
+      "ms": 2.53,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_regressions.DEF13_RelativeChangesKeepTheirDirection.test_relative_phrasings_apply_in_the_stated_direction",
+      "module": "test_regressions",
+      "status": "PASS",
+      "ms": 8.57,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_regressions.DEF14_RelativeChangeNeedsAUnitAndADirection.test_a_relative_change_that_leaves_the_allowed_range_is_refused_with_the_real_reason",
+      "module": "test_regressions",
+      "status": "PASS",
+      "ms": 1.2,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_regressions.DEF14_RelativeChangeNeedsAUnitAndADirection.test_unitless_tenure_change_is_clarified_not_guessed",
+      "module": "test_regressions",
+      "status": "PASS",
+      "ms": 2.32,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_regressions.DEF14_RelativeChangeNeedsAUnitAndADirection.test_unknown_direction_is_asked_not_guessed",
+      "module": "test_regressions",
+      "status": "PASS",
+      "ms": 0.59,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_regressions.DEF15_EmiBudgetsAreNotIncomeOrAmount.test_an_emi_figure_next_to_a_real_income_keeps_the_income",
+      "module": "test_regressions",
+      "status": "PASS",
+      "ms": 0.47,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_regressions.DEF15_EmiBudgetsAreNotIncomeOrAmount.test_budget_statement_before_any_details_stores_nothing",
+      "module": "test_regressions",
+      "status": "PASS",
+      "ms": 0.42,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_regressions.DEF15_EmiBudgetsAreNotIncomeOrAmount.test_budget_statements_change_nothing_and_say_so",
+      "module": "test_regressions",
+      "status": "PASS",
+      "ms": 8.24,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_regressions.DEF15_EmiBudgetsAreNotIncomeOrAmount.test_normal_income_statements_are_not_mistaken_for_budgets",
+      "module": "test_regressions",
+      "status": "PASS",
+      "ms": 0.65,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_regressions.DEF15_EmiBudgetsAreNotIncomeOrAmount.test_questions_about_the_emi_keep_their_amount_and_tenure",
+      "module": "test_regressions",
+      "status": "PASS",
+      "ms": 2.52,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_regressions.DEF16_AbsurdlyLargeNumbers.test_a_huge_amount_does_not_hide_a_valid_tenure_in_the_same_message",
+      "module": "test_regressions",
+      "status": "PASS",
+      "ms": 0.53,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_regressions.DEF16_AbsurdlyLargeNumbers.test_no_crash_nothing_stored_and_no_digit_wall_in_the_reply",
+      "module": "test_regressions",
+      "status": "PASS",
+      "ms": 285.25,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_regressions.DEF16_AbsurdlyLargeNumbers.test_the_reply_names_the_problem_in_words",
+      "module": "test_regressions",
+      "status": "PASS",
+      "ms": 1.73,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_regressions.DEF17_RateStatementsAreDeclinedHonestly.test_custom_rates_are_not_applied_and_the_card_is_shown",
+      "module": "test_regressions",
+      "status": "PASS",
+      "ms": 1.87,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_regressions.DEF17_RateStatementsAreDeclinedHonestly.test_percent_before_any_details_does_not_become_a_slot",
+      "module": "test_regressions",
+      "status": "PASS",
+      "ms": 0.42,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_regressions.DEF18_BareNumberWhilePeriodIsPending.test_change_during_a_pending_period_question_is_not_read_as_income",
+      "module": "test_regressions",
+      "status": "PASS",
+      "ms": 0.69,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_regressions.DEF18_BareNumberWhilePeriodIsPending.test_new_figure_replaces_the_pending_income_and_nothing_else_is_stored",
+      "module": "test_regressions",
+      "status": "PASS",
+      "ms": 0.51,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_regressions.DEF19_PerAnnumPerMonthAbbreviations.test_answers_to_the_period_question",
+      "module": "test_regressions",
+      "status": "PASS",
+      "ms": 1.8,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_regressions.DEF19_PerAnnumPerMonthAbbreviations.test_p_a_in_a_full_statement_converts_to_monthly",
+      "module": "test_regressions",
+      "status": "PASS",
+      "ms": 0.52,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_regressions.DEF20_RelativeIncomeIsNotGuessed.test_income_differences_are_declined_and_the_old_income_is_kept",
+      "module": "test_regressions",
+      "status": "PASS",
+      "ms": 1.79,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_regressions.DEF21_StatusPhrasings.test_explicit_ids_still_work_and_unknown_ids_are_reported",
+      "module": "test_regressions",
+      "status": "PASS",
+      "ms": 0.83,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_regressions.DEF21_StatusPhrasings.test_status_of_my_application_after_submitting",
+      "module": "test_regressions",
+      "status": "PASS",
+      "ms": 3.62,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_regressions.DEF21_StatusPhrasings.test_without_a_known_application_the_assistant_asks_instead_of_inventing_an_id",
+      "module": "test_regressions",
+      "status": "PASS",
+      "ms": 1.06,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_regressions.DEF22_SubmitWhilePeriodAnswerIsPending.test_submit_is_blocked_with_the_true_reason_and_resumes_after_the_answer",
+      "module": "test_regressions",
+      "status": "PASS",
+      "ms": 1.35,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_regressions.DEF23_UnsupportedQuestionAfterAQuote.test_the_apology_appears_after_a_quote_too",
+      "module": "test_regressions",
+      "status": "PASS",
+      "ms": 1.76,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_regressions.DEF23_UnsupportedQuestionAfterAQuote.test_understood_questions_are_not_apologised_for",
+      "module": "test_regressions",
+      "status": "PASS",
+      "ms": 0.61,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_regressions.DEF24_RateQuestionsDoNotChangeTheTenure.test_a_rate_question_with_all_three_details_quotes_and_answers",
+      "module": "test_regressions",
+      "status": "PASS",
+      "ms": 0.59,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_regressions.DEF24_RateQuestionsDoNotChangeTheTenure.test_rate_question_next_to_other_details_keeps_the_details",
+      "module": "test_regressions",
+      "status": "PASS",
+      "ms": 1.22,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_regressions.DEF24_RateQuestionsDoNotChangeTheTenure.test_rate_question_without_a_question_mark",
+      "module": "test_regressions",
+      "status": "PASS",
+      "ms": 0.63,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_regressions.DEF25_ZeroTenureWording.test_zero_is_not_a_duration",
+      "module": "test_regressions",
+      "status": "PASS",
+      "ms": 0.79,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_rules_eligibility.Evaluate.test_alternatives_are_the_true_optimum",
+      "module": "test_rules_eligibility",
+      "status": "PASS",
+      "ms": 0.76,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_rules_eligibility.Evaluate.test_below_minimum_income_offers_no_alternatives",
+      "module": "test_rules_eligibility",
+      "status": "PASS",
+      "ms": 0.02,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_rules_eligibility.Evaluate.test_eligible_case_matches_reference",
+      "module": "test_rules_eligibility",
+      "status": "PASS",
+      "ms": 0.02,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_rules_eligibility.Evaluate.test_emi_limit_boundary_is_inclusive",
+      "module": "test_rules_eligibility",
+      "status": "PASS",
+      "ms": 0.08,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_rules_eligibility.Evaluate.test_minimum_income_boundary_is_inclusive",
+      "module": "test_rules_eligibility",
+      "status": "PASS",
+      "ms": 0.02,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_rules_eligibility.Evaluate.test_no_amount_fits_returns_none",
+      "module": "test_rules_eligibility",
+      "status": "PASS",
+      "ms": 0.04,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_rules_eligibility.Evaluate.test_verdict_matches_oracle_over_a_grid",
+      "module": "test_rules_eligibility",
+      "status": "PASS",
+      "ms": 7.99,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_rules_eligibility.Validation.test_amount_boundaries",
+      "module": "test_rules_eligibility",
+      "status": "PASS",
+      "ms": 0.02,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_rules_eligibility.Validation.test_income_plausibility_is_validation_but_minimum_income_is_eligibility",
+      "module": "test_rules_eligibility",
+      "status": "PASS",
+      "ms": 0.01,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_rules_eligibility.Validation.test_rate_card_boundaries",
+      "module": "test_rules_eligibility",
+      "status": "PASS",
+      "ms": 0.02,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_rules_eligibility.Validation.test_rules_come_from_the_json_file",
+      "module": "test_rules_eligibility",
+      "status": "PASS",
+      "ms": 0.01,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_rules_eligibility.Validation.test_tenure_boundaries",
+      "module": "test_rules_eligibility",
+      "status": "PASS",
+      "ms": 0.01,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_scenarios.AssignmentMinimums.test_at_least_one_multi_turn_use_case_and_one_user_correction",
+      "module": "test_scenarios",
+      "status": "PASS",
+      "ms": 0.02,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_scenarios.AssignmentMinimums.test_every_failure_type_named_in_the_brief_is_covered",
+      "module": "test_scenarios",
+      "status": "PASS",
+      "ms": 0.02,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_scenarios.AssignmentMinimums.test_five_distinct_use_cases",
+      "module": "test_scenarios",
+      "status": "PASS",
+      "ms": 0.01,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_scenarios.AssignmentMinimums.test_negative_and_edge_scenarios_exist",
+      "module": "test_scenarios",
+      "status": "PASS",
+      "ms": 0.01,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_scenarios.AssignmentMinimums.test_the_use_cases_cover_lookup_write_confirmation_and_correction",
+      "module": "test_scenarios",
+      "status": "PASS",
+      "ms": 0.01,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_scenarios.Reproducibility.test_transcripts_are_byte_for_byte_reproducible",
+      "module": "test_scenarios",
+      "status": "PASS",
+      "ms": 29.48,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_scenarios.RunnerCanFail.test_transcript_contains_user_assistant_and_tool_lines",
+      "module": "test_scenarios",
+      "status": "PASS",
+      "ms": 0.59,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_scenarios.RunnerCanFail.test_wrong_expectations_are_reported",
+      "module": "test_scenarios",
+      "status": "PASS",
+      "ms": 0.58,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_scenarios.ScenarioTests.test_E10_relative_changes_direction_and_unit_are",
+      "module": "test_scenarios",
+      "status": "PASS",
+      "ms": 0.95,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_scenarios.ScenarioTests.test_E1_invalid_values_too_large_too_long_negative",
+      "module": "test_scenarios",
+      "status": "PASS",
+      "ms": 0.76,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_scenarios.ScenarioTests.test_E2_range_instead_of_a_value_between_5_and_7",
+      "module": "test_scenarios",
+      "status": "PASS",
+      "ms": 0.5,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_scenarios.ScenarioTests.test_E3_empty_whitespace_only_and_nonsense_input",
+      "module": "test_scenarios",
+      "status": "PASS",
+      "ms": 0.48,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_scenarios.ScenarioTests.test_E4_income_without_a_period_ask_do_not_guess",
+      "module": "test_scenarios",
+      "status": "PASS",
+      "ms": 0.58,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_scenarios.ScenarioTests.test_E5_correction_while_a_confirmation_is_pending",
+      "module": "test_scenarios",
+      "status": "PASS",
+      "ms": 0.87,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_scenarios.ScenarioTests.test_E6_over_long_message",
+      "module": "test_scenarios",
+      "status": "PASS",
+      "ms": 0.39,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_scenarios.ScenarioTests.test_E7_relative_change_that_would_give_an_invalid",
+      "module": "test_scenarios",
+      "status": "PASS",
+      "ms": 0.74,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_scenarios.ScenarioTests.test_E8_understood_but_unsupported_custom_interest",
+      "module": "test_scenarios",
+      "status": "PASS",
+      "ms": 0.5,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_scenarios.ScenarioTests.test_E9_consent_gate_a_refusal_that_contains_the",
+      "module": "test_scenarios",
+      "status": "PASS",
+      "ms": 0.85,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_scenarios.ScenarioTests.test_F1_service_outage_during_the_write_action",
+      "module": "test_scenarios",
+      "status": "PASS",
+      "ms": 0.74,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_scenarios.ScenarioTests.test_F2_no_matching_record_unknown_application_id",
+      "module": "test_scenarios",
+      "status": "PASS",
+      "ms": 0.53,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_scenarios.ScenarioTests.test_F3_unavailable_product_home_loan_requested",
+      "module": "test_scenarios",
+      "status": "PASS",
+      "ms": 0.45,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_scenarios.ScenarioTests.test_F4_out_of_scope_request",
+      "module": "test_scenarios",
+      "status": "PASS",
+      "ms": 0.46,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_scenarios.ScenarioTests.test_F5_ambiguous_reference_make_it_5_with_no_unit",
+      "module": "test_scenarios",
+      "status": "PASS",
+      "ms": 0.74,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_scenarios.ScenarioTests.test_F6_service_outage_while_computing_the_quote",
+      "module": "test_scenarios",
+      "status": "PASS",
+      "ms": 0.59,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_scenarios.ScenarioTests.test_F7_ineligible_applicant_explanation_and_a",
+      "module": "test_scenarios",
+      "status": "PASS",
+      "ms": 0.61,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_scenarios.ScenarioTests.test_UC1_one_shot_quote_from_a_single_multi_detail",
+      "module": "test_scenarios",
+      "status": "PASS",
+      "ms": 0.56,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_scenarios.ScenarioTests.test_UC2_guided_multi_turn_slot_filling_with_a",
+      "module": "test_scenarios",
+      "status": "PASS",
+      "ms": 0.7,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_scenarios.ScenarioTests.test_UC3_user_corrections_amount_then_tenure_with",
+      "module": "test_scenarios",
+      "status": "PASS",
+      "ms": 0.97,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_scenarios.ScenarioTests.test_UC4_rules_questions_answered_with_citations_mid",
+      "module": "test_scenarios",
+      "status": "PASS",
+      "ms": 0.9,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_scenarios.ScenarioTests.test_UC5_confirm_then_submit_write_action_and",
+      "module": "test_scenarios",
+      "status": "PASS",
+      "ms": 0.85,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_state.FailureRecovery.test_an_internal_error_rolls_back_the_turn_and_keeps_earlier_details",
+      "module": "test_state",
+      "status": "PASS",
+      "ms": 0.63,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_state.FailureRecovery.test_strict_mode_surfaces_the_error",
+      "module": "test_state",
+      "status": "PASS",
+      "ms": 0.39,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_state.Interactions.test_an_unrelated_question_keeps_the_confirmation_open",
+      "module": "test_state",
+      "status": "PASS",
+      "ms": 0.65,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_state.Interactions.test_cancelling_keeps_the_quote",
+      "module": "test_state",
+      "status": "PASS",
+      "ms": 0.59,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_state.Interactions.test_rate_what_if_does_not_change_the_tenure",
+      "module": "test_state",
+      "status": "PASS",
+      "ms": 0.63,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_state.Interactions.test_status_without_an_id_uses_the_last_application_or_asks",
+      "module": "test_state",
+      "status": "PASS",
+      "ms": 0.84,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_state.Interactions.test_yes_to_the_offer_asks_for_confirmation_instead_of_writing",
+      "module": "test_state",
+      "status": "PASS",
+      "ms": 0.57,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_state.Interactions.test_yes_with_no_open_question_is_harmless",
+      "module": "test_state",
+      "status": "PASS",
+      "ms": 0.42,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_state.Persistence.test_conversation_resumes_after_a_restart",
+      "module": "test_state",
+      "status": "PASS",
+      "ms": 3.12,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_state.Persistence.test_session_ids_are_isolated",
+      "module": "test_state",
+      "status": "PASS",
+      "ms": 0.63,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_state.Persistence.test_unsafe_session_ids_cannot_escape_the_directory",
+      "module": "test_state",
+      "status": "PASS",
+      "ms": 0.41,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_state.Reset.test_a_new_quote_after_reset_can_be_submitted_again",
+      "module": "test_state",
+      "status": "PASS",
+      "ms": 1.06,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_state.Reset.test_correction_after_submission_starts_a_new_quote_and_keeps_the_old_application",
+      "module": "test_state",
+      "status": "PASS",
+      "ms": 0.77,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_state.Reset.test_new_quote_clears_the_quote_but_keeps_submitted_applications",
+      "module": "test_state",
+      "status": "PASS",
+      "ms": 0.69,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_state.RoundTrip.test_full_state_survives_json",
+      "module": "test_state",
+      "status": "PASS",
+      "ms": 0.64,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_textnum.Durations.test_per_month_is_not_a_duration",
+      "module": "test_textnum",
+      "status": "PASS",
+      "ms": 0.02,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_textnum.Durations.test_years_and_months_are_merged",
+      "module": "test_textnum",
+      "status": "PASS",
+      "ms": 0.03,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_textnum.Durations.test_years_and_months_become_months",
+      "module": "test_textnum",
+      "status": "PASS",
+      "ms": 0.05,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_textnum.Money.test_currency_marks_a_number_as_money",
+      "module": "test_textnum",
+      "status": "PASS",
+      "ms": 0.03,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_textnum.Money.test_detached_l_is_not_lakh",
+      "module": "test_textnum",
+      "status": "PASS",
+      "ms": 0.01,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_textnum.Money.test_negative_numbers_keep_their_sign",
+      "module": "test_textnum",
+      "status": "PASS",
+      "ms": 0.02,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_textnum.Money.test_unit_must_end_the_word",
+      "module": "test_textnum",
+      "status": "PASS",
+      "ms": 0.01,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_textnum.Money.test_units_and_formats",
+      "module": "test_textnum",
+      "status": "PASS",
+      "ms": 0.11,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_textnum.OtherMentions.test_application_id_is_not_read_as_money",
+      "module": "test_textnum",
+      "status": "PASS",
+      "ms": 0.02,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_textnum.OtherMentions.test_percent",
+      "module": "test_textnum",
+      "status": "PASS",
+      "ms": 0.01,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_textnum.Ranges.test_range_forms",
+      "module": "test_textnum",
+      "status": "PASS",
+      "ms": 0.06,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_textnum.Ranges.test_two_separate_facts_are_not_a_range",
+      "module": "test_textnum",
+      "status": "PASS",
+      "ms": 0.03,
+      "detail": ""
+    },
+    {
+      "id": "tests.test_textnum.WordsToDigits.test_conversions",
+      "module": "test_textnum",
+      "status": "PASS",
+      "ms": 0.14,
+      "detail": ""
+    }
+  ]
+}
