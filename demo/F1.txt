@@ -1,0 +1,7 @@
+# F1 - Service outage during the write action: honest failure, then safe retry
+# run:  python -m loan_assistant --script demo/F1.txt --trace --fail submit_application:1
+
+I earn 90k a month. I need 8 lakh for 5 years
+submit
+yes
+retry

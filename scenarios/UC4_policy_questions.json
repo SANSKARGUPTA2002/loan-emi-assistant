@@ -1,0 +1,67 @@
+{
+  "id": "UC4",
+  "title": "Rules questions answered with citations mid-conversation (retrieval) without losing state",
+  "kind": "use_case",
+  "goal": "Ask about the loan rules while the quote is half-built; get cited answers from the sample policy sheet and then carry on exactly where the conversation stopped.",
+  "prior_context": "The amount (₹4,00,000) is already known; the assistant is waiting for the income when the user interrupts.",
+  "expected_action": "search_policy retrieves the matching passage (retrieval, cited by ID). A rate question with a tenure also calls lookup_interest_rate and must NOT change the stored tenure. The pending question (income) is re-asked afterwards.",
+  "expected_response": "Passage R-INC-01 (minimum ₹25,000); the 36-month rate 11.50% plus the R-RATE-01 rate card; later M-EMI-01 (the formula). Each answer is followed by the open question.",
+  "success_condition": "Answers cite the correct passage IDs and contain the numbers from rules.json; the stored slots do not change during questions; the pending slot question persists; the final quote EMI equals the reference ₹13,190.",
+  "turns": [
+    {
+      "user": "I want a loan of 4 lakh",
+      "expect": {
+        "stage": "COLLECTING",
+        "slots": {"monthly_income": null, "loan_amount": 400000, "tenure_months": null},
+        "awaiting": "slot:monthly_income"
+      }
+    },
+    {
+      "user": "what's the minimum income needed?",
+      "expect": {
+        "stage": "COLLECTING",
+        "slots": {"loan_amount": 400000, "monthly_income": null},
+        "tools": ["search_policy"],
+        "awaiting": "slot:monthly_income",
+        "acts_include": ["ask_policy"],
+        "reply_contains": ["[R-INC-01]", "at least ₹25,000", "What is your gross monthly income"]
+      }
+    },
+    {
+      "user": "what's the interest rate for 3 years?",
+      "expect": {
+        "stage": "COLLECTING",
+        "slots": {"loan_amount": 400000, "tenure_months": null},
+        "tools": ["lookup_interest_rate", "search_policy"],
+        "awaiting": "slot:monthly_income",
+        "reply_contains": ["For a tenure of 36 months (3 years) the rate is 11.50% p.a.", "[R-RATE-01]", "What is your gross monthly income"]
+      }
+    },
+    {
+      "user": "I earn 40k per month",
+      "expect": {
+        "slots": {"monthly_income": 40000, "loan_amount": 400000, "tenure_months": null},
+        "awaiting": "slot:tenure_months",
+        "reply_contains": ["Got it — monthly income ₹40,000."]
+      }
+    },
+    {
+      "user": "36 months",
+      "expect": {
+        "stage": "QUOTED",
+        "slots": {"monthly_income": 40000, "loan_amount": 400000, "tenure_months": 36},
+        "quote": {"emi": 13190, "eligible": true, "annual_rate_pct": "11.50"},
+        "tools": ["lookup_interest_rate", "calculate_emi", "check_eligibility"]
+      }
+    },
+    {
+      "user": "how is EMI calculated?",
+      "expect": {
+        "stage": "QUOTED",
+        "quote": {"emi": 13190},
+        "tools": ["search_policy"],
+        "reply_contains": ["[M-EMI-01]", "EMI = P × r × (1+r)^n"]
+      }
+    }
+  ]
+}

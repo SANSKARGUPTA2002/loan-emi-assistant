@@ -1,0 +1,4 @@
+# F3 - Unavailable product: home loan requested
+# run:  python -m loan_assistant --script demo/F3.txt --trace
+
+I want a home loan of 40 lakh

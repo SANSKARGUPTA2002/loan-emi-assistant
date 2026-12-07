@@ -1,0 +1,4 @@
+# UC1 - One-shot quote from a single multi-detail message
+# run:  python -m loan_assistant --script demo/UC1.txt --trace
+
+I earn 80,000 a month and need a 6 lakh loan for 4 years

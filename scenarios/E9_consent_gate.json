@@ -1,0 +1,47 @@
+{
+  "id": "E9",
+  "title": "Consent gate: a refusal that contains the word 'submit' must not write",
+  "kind": "edge",
+  "goal": "Only an explicit yes (or a bare 'submit') after the confirmation prompt may create the application. Messages such as \"wait, don't submit\" or a question about submitting must never be read as consent.",
+  "prior_context": "Eligible quote ₹90,000/month, ₹8,00,000, 60 months; the assistant has just asked 'Please confirm'.",
+  "expected_action": "\"wait, don't submit\" is treated as a refusal (pending action cleared, quote kept); after asking again, 'is it safe to submit?' is a question, so the assistant keeps waiting; only the final 'yes' calls submit_application.",
+  "expected_response": "'Okay — I have not submitted anything', then the confirmation prompt twice, then the application ID.",
+  "success_condition": "Zero writes until the final 'yes'; exactly one application (LN-100004) exists at the end.",
+  "turns": [
+    {"user": "I earn 90k a month. I need 8 lakh for 5 years", "expect": {"stage": "QUOTED", "quote": {"emi": 17998}}},
+    {"user": "submit", "expect": {"stage": "CONFIRMING", "awaiting": "confirm_submit", "writes": 0}},
+    {
+      "user": "wait, don't submit",
+      "expect": {
+        "stage": "QUOTED",
+        "tools": [],
+        "writes": 0,
+        "applications": [],
+        "awaiting": null,
+        "reply_contains": ["Okay — I have not submitted anything."]
+      }
+    },
+    {"user": "submit", "expect": {"stage": "CONFIRMING", "awaiting": "confirm_submit", "writes": 0}},
+    {
+      "user": "is it safe to submit?",
+      "expect": {
+        "stage": "CONFIRMING",
+        "tools": [],
+        "writes": 0,
+        "applications": [],
+        "awaiting": "confirm_submit",
+        "reply_contains": ["Please confirm."]
+      }
+    },
+    {
+      "user": "yes",
+      "expect": {
+        "stage": "SUBMITTED",
+        "tools": ["submit_application"],
+        "writes": 1,
+        "applications": ["LN-100004"],
+        "reply_contains": ["Application ID : LN-100004"]
+      }
+    }
+  ]
+}

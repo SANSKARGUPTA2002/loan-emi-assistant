@@ -1,0 +1,5 @@
+# F2 - No matching record: unknown application ID
+# run:  python -m loan_assistant --script demo/F2.txt --trace
+
+status LN-999999
+what is the status of LN-100002?

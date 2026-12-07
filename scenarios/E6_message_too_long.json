@@ -1,0 +1,21 @@
+{
+  "id": "E6",
+  "title": "Over-long message",
+  "kind": "edge",
+  "goal": "A message above the length limit must be rejected politely instead of being parsed.",
+  "prior_context": "New conversation.",
+  "expected_action": "Input handling rejects text longer than 500 characters before the NLU runs; no tool call.",
+  "expected_response": "'That message is too long for me to read reliably (limit 500 characters)'.",
+  "success_condition": "A 600-character message produces the length notice, no tool call and no state change.",
+  "turns": [
+    {
+      "user": "x",
+      "user_repeat": 600,
+      "expect": {
+        "tools": [],
+        "slots": {"monthly_income": null, "loan_amount": null, "tenure_months": null},
+        "reply_contains": ["too long", "limit 500 characters"]
+      }
+    }
+  ]
+}

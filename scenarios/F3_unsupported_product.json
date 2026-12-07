@@ -1,0 +1,23 @@
+{
+  "id": "F3",
+  "title": "Unavailable product: home loan requested",
+  "kind": "failure",
+  "goal": "A product the sample catalogue does not offer must be declined clearly, and nothing from that message may be stored as a personal-loan detail.",
+  "prior_context": "New conversation.",
+  "expected_action": "NLU flags unsupported_product; no tool is called; the assistant redirects to the personal loan and asks for the first missing slot.",
+  "expected_response": "'“home loan” isn't available here ... only the Sample Personal Loan' plus the income question.",
+  "success_condition": "The refusal names the product; the ₹40 lakh in the same message is NOT stored; no tool call; the conversation continues with the income question.",
+  "turns": [
+    {
+      "user": "I want a home loan of 40 lakh",
+      "expect": {
+        "stage": "COLLECTING",
+        "slots": {"monthly_income": null, "loan_amount": null, "tenure_months": null},
+        "tools": [],
+        "awaiting": "slot:monthly_income",
+        "acts_include": ["unsupported_product"],
+        "reply_contains": ["“home loan” isn't available here", "Sample Personal Loan", "What is your gross monthly income"]
+      }
+    }
+  ]
+}

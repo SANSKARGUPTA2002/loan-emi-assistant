@@ -1,0 +1,32 @@
+{
+  "id": "E4",
+  "title": "Income without a period: ask, do not guess",
+  "kind": "edge",
+  "goal": "'I earn 60000' could be per month or per year; the assistant must ask instead of assuming, then use the answer.",
+  "prior_context": "New conversation.",
+  "expected_action": "NLU marks the income as needs_period; the DM keeps the other two slots, asks the question and waits (awaiting income_period); 'monthly' resolves it and the quote is built.",
+  "expected_response": "'Is ₹60,000 your income per month or per year?' then a quote with EMI ₹16,488.",
+  "success_condition": "No quote and no income stored until the period is known; income = ₹60,000 per month after 'monthly'; EMI equals the reference ₹16,488.",
+  "turns": [
+    {
+      "user": "I earn 60000, need 5 lakh for 3 years",
+      "expect": {
+        "stage": "COLLECTING",
+        "slots": {"monthly_income": null, "loan_amount": 500000, "tenure_months": 36},
+        "tools": [],
+        "awaiting": "income_period",
+        "reply_contains": ["Is ₹60,000 your income per month or per year?"]
+      }
+    },
+    {
+      "user": "monthly",
+      "expect": {
+        "stage": "QUOTED",
+        "slots": {"monthly_income": 60000, "loan_amount": 500000, "tenure_months": 36},
+        "quote": {"emi": 16488, "eligible": true, "emi_to_income_pct": "27.5"},
+        "tools": ["lookup_interest_rate", "calculate_emi", "check_eligibility"],
+        "awaiting": null
+      }
+    }
+  ]
+}

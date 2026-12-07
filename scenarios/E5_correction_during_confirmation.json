@@ -1,0 +1,38 @@
+{
+  "id": "E5",
+  "title": "Correction while a confirmation is pending",
+  "kind": "edge",
+  "goal": "If the user changes a detail after being asked to confirm, the old confirmation must be withdrawn and the new numbers must be confirmed before anything is written.",
+  "prior_context": "Eligible quote ₹90,000/month, ₹8,00,000, 60 months; the assistant has just asked 'Please confirm'.",
+  "expected_action": "'no, make it 7 lakh' is treated as a correction (not a plain 'no'): pending action cleared, amount updated, EMI and eligibility recomputed. The second 'submit' + 'yes' performs the single write.",
+  "expected_response": "'I've withdrawn the confirmation request - nothing was submitted', a quote with EMI ₹15,749, a new confirmation prompt, then the ID.",
+  "success_condition": "Zero writes until the final 'yes'; the stored application uses ₹7,00,000 (EMI ₹15,749), not the original ₹8,00,000.",
+  "turns": [
+    {"user": "I earn 90k a month. I need 8 lakh for 5 years", "expect": {"stage": "QUOTED", "quote": {"emi": 17998}}},
+    {"user": "submit", "expect": {"stage": "CONFIRMING", "awaiting": "confirm_submit", "writes": 0}},
+    {
+      "user": "no, make it 7 lakh",
+      "expect": {
+        "stage": "QUOTED",
+        "slots": {"loan_amount": 700000},
+        "quote": {"emi": 15749, "eligible": true},
+        "tools": ["calculate_emi", "check_eligibility"],
+        "writes": 0,
+        "awaiting": null,
+        "reply_contains": ["I've withdrawn the confirmation request — nothing was submitted.", "Updated loan amount: ₹8,00,000 → ₹7,00,000."]
+      }
+    },
+    {"user": "submit it", "expect": {"stage": "CONFIRMING", "writes": 0, "reply_contains": ["₹7,00,000 for 60 months (5 years) at 12.50% p.a. — EMI ₹15,749"]}},
+    {
+      "user": "yes",
+      "expect": {
+        "stage": "SUBMITTED",
+        "tools": ["submit_application"],
+        "writes": 1,
+        "applications": ["LN-100004"],
+        "reply_contains": ["Details        : ₹7,00,000 · 60 months · 12.50% · EMI ₹15,749"],
+        "reply_not_contains": ["₹8,00,000"]
+      }
+    }
+  ]
+}

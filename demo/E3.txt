@@ -1,0 +1,5 @@
+# E3 - Empty, whitespace-only and nonsense input
+# run:  python -m loan_assistant --script demo/E3.txt --trace
+
+asdf qwerty
+zzz ???

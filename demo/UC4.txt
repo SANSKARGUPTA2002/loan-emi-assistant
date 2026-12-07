@@ -1,0 +1,9 @@
+# UC4 - Rules questions answered with citations mid-conversation (retrieval) without losing state
+# run:  python -m loan_assistant --script demo/UC4.txt --trace
+
+I want a loan of 4 lakh
+what's the minimum income needed?
+what's the interest rate for 3 years?
+I earn 40k per month
+36 months
+how is EMI calculated?

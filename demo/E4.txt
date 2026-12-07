@@ -1,0 +1,5 @@
+# E4 - Income without a period: ask, do not guess
+# run:  python -m loan_assistant --script demo/E4.txt --trace
+
+I earn 60000, need 5 lakh for 3 years
+monthly

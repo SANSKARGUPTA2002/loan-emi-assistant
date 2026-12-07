@@ -1,0 +1,26 @@
+{
+  "id": "F4",
+  "title": "Out-of-scope request",
+  "kind": "failure",
+  "goal": "A request unrelated to loan EMI and eligibility must be declined without a made-up answer.",
+  "prior_context": "New conversation.",
+  "expected_action": "NLU detects out_of_scope; no tool call; the scope is restated and the first slot question is asked.",
+  "expected_response": "'That's outside what I can help with ...' followed by the income question.",
+  "success_condition": "No weather (or any other invented) information is given; no tool call; state unchanged.",
+  "turns": [
+    {
+      "user": "what's the weather today?",
+      "expect": {
+        "tools": [],
+        "slots": {"monthly_income": null, "loan_amount": null, "tenure_months": null},
+        "acts_include": ["out_of_scope"],
+        "reply_contains": ["That's outside what I can help with", "EMI and eligibility"],
+        "reply_not_contains": ["°", "sunny", "rain"]
+      }
+    },
+    {
+      "user": "tell me a joke",
+      "expect": {"tools": [], "reply_contains": ["That's outside what I can help with"]}
+    }
+  ]
+}

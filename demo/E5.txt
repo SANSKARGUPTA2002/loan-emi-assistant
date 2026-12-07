@@ -1,0 +1,8 @@
+# E5 - Correction while a confirmation is pending
+# run:  python -m loan_assistant --script demo/E5.txt --trace
+
+I earn 90k a month. I need 8 lakh for 5 years
+submit
+no, make it 7 lakh
+submit it
+yes

@@ -1,0 +1,9 @@
+# E9 - Consent gate: a refusal that contains the word 'submit' must not write
+# run:  python -m loan_assistant --script demo/E9.txt --trace
+
+I earn 90k a month. I need 8 lakh for 5 years
+submit
+wait, don't submit
+submit
+is it safe to submit?
+yes

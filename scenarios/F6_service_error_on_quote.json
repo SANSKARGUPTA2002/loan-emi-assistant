@@ -1,0 +1,33 @@
+{
+  "id": "F6",
+  "title": "Service outage while computing the quote: details kept, retry works",
+  "kind": "failure",
+  "goal": "If a calculation service fails, the assistant must not show numbers it could not compute, must keep the user's details, and must recover on retry.",
+  "prior_context": "A simulated outage of calculate_emi is injected for the first call.",
+  "expected_action": "lookup_interest_rate succeeds, calculate_emi fails (service_unavailable); the quote is not built. 'retry' recomputes everything.",
+  "expected_response": "'I couldn't complete the EMI calculation ... Your details are saved. Say “retry”'; then the normal quote with EMI ₹17,998.",
+  "success_condition": "No EMI/eligibility figures in the failure reply; the three slots are kept; after retry the quote equals the reference ₹17,998.",
+  "faults": {"calculate_emi": 1},
+  "turns": [
+    {
+      "user": "I earn 90k a month. I need 8 lakh for 5 years",
+      "expect": {
+        "stage": "COLLECTING",
+        "slots": {"monthly_income": 90000, "loan_amount": 800000, "tenure_months": 60},
+        "quote": {"emi": null},
+        "tools": ["lookup_interest_rate", "calculate_emi"],
+        "reply_contains": ["I couldn't complete the EMI calculation", "Your details are saved", "“retry”"],
+        "reply_not_contains": ["Monthly EMI", "ELIGIBLE"]
+      }
+    },
+    {
+      "user": "retry",
+      "expect": {
+        "stage": "QUOTED",
+        "quote": {"emi": 17998, "eligible": true},
+        "tools": ["lookup_interest_rate", "calculate_emi", "check_eligibility"],
+        "reply_contains": ["Monthly EMI : ₹17,998"]
+      }
+    }
+  ]
+}

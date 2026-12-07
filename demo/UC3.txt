@@ -1,0 +1,6 @@
+# UC3 - User corrections: amount then tenure, with dependent values re-checked
+# run:  python -m loan_assistant --script demo/UC3.txt --trace
+
+I earn 80,000 a month and need a 6 lakh loan for 4 years
+make it 15 lakh instead
+what about 6 years?

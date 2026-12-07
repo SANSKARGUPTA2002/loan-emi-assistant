@@ -1,0 +1,37 @@
+{
+  "id": "F1",
+  "title": "Service outage during the write action: honest failure, then safe retry",
+  "kind": "failure",
+  "goal": "When the mock service fails while submitting, the assistant must say so, must not claim an application exists, and a retry must create exactly one application.",
+  "prior_context": "Eligible quote ₹90,000/month, ₹8,00,000, 60 months; a simulated outage of submit_application is injected for the first call.",
+  "expected_action": "submit_application fails with service_unavailable (nothing written). 'retry' re-sends the same idempotency key and succeeds.",
+  "expected_response": "'I couldn't submit ... Nothing was saved, so there is no application ID', then a normal success message with LN-100004 after the retry.",
+  "success_condition": "No application ID or success wording after the failure; successful writes = 0 after the failure and 1 after the retry; exactly one application exists.",
+  "faults": {"submit_application": 1},
+  "turns": [
+    {"user": "I earn 90k a month. I need 8 lakh for 5 years", "expect": {"stage": "QUOTED", "quote": {"emi": 17998, "eligible": true}, "writes": 0}},
+    {"user": "submit", "expect": {"stage": "CONFIRMING", "tools": [], "writes": 0}},
+    {
+      "user": "yes",
+      "expect": {
+        "stage": "CONFIRMING",
+        "tools": ["submit_application"],
+        "writes": 0,
+        "applications": [],
+        "awaiting": "confirm_submit",
+        "reply_contains": ["I couldn't submit the application", "service is not responding", "Nothing was saved, so there is no application ID", "“retry”"],
+        "reply_not_contains": ["Done", "LN-100004", "Application ID :"]
+      }
+    },
+    {
+      "user": "retry",
+      "expect": {
+        "stage": "SUBMITTED",
+        "tools": ["submit_application"],
+        "writes": 1,
+        "applications": ["LN-100004"],
+        "reply_contains": ["Application ID : LN-100004"]
+      }
+    }
+  ]
+}

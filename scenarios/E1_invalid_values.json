@@ -1,0 +1,49 @@
+{
+  "id": "E1",
+  "title": "Invalid values: too large, too long, negative and zero",
+  "kind": "edge",
+  "goal": "Values that break the product limits (R-AMT-01, R-TEN-01) or are not positive must be rejected with the rule that was broken, never stored, and re-asked.",
+  "prior_context": "New conversation; the first message mixes one valid and two invalid values.",
+  "expected_action": "validate_slot rejects ₹40 lakh (above ₹25,00,000) and 10 years (above 84 months) while keeping the valid income; later '-5 lakh' and '0 months' are rejected as non-positive; valid replies resume the flow.",
+  "expected_response": "Two rule-citing errors in the first reply; 'must be a positive number' for -5 lakh and 0 months; a normal quote at the end (EMI ₹15,653).",
+  "success_condition": "No invalid value ever appears in the stored slots; every error names the rule or says 'positive'; the valid income is kept; the final quote is correct.",
+  "turns": [
+    {
+      "user": "I earn 80k a month, need 40 lakh for 10 years",
+      "expect": {
+        "stage": "COLLECTING",
+        "slots": {"monthly_income": 80000, "loan_amount": null, "tenure_months": null},
+        "tools": [],
+        "awaiting": "slot:loan_amount",
+        "reply_contains": ["₹40,00,000 is above the maximum loan amount of ₹25,00,000", "R-AMT-01", "120 months (10 years) is longer than the maximum tenure of 84 months", "R-TEN-01"]
+      }
+    },
+    {
+      "user": "-5 lakh",
+      "expect": {
+        "slots": {"loan_amount": null},
+        "tools": [],
+        "awaiting": "slot:loan_amount",
+        "reply_contains": ["The loan amount must be a positive number", "“-5 lakh”"]
+      }
+    },
+    {"user": "6 lakh", "expect": {"slots": {"loan_amount": 600000}, "awaiting": "slot:tenure_months"}},
+    {
+      "user": "0 months",
+      "expect": {
+        "slots": {"tenure_months": null},
+        "tools": [],
+        "awaiting": "slot:tenure_months",
+        "reply_contains": ["The tenure must be a positive number", "“0 months”"]
+      }
+    },
+    {
+      "user": "4 years",
+      "expect": {
+        "stage": "QUOTED",
+        "slots": {"monthly_income": 80000, "loan_amount": 600000, "tenure_months": 48},
+        "quote": {"emi": 15653, "eligible": true}
+      }
+    }
+  ]
+}

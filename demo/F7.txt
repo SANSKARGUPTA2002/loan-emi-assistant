@@ -1,0 +1,5 @@
+# F7 - Ineligible applicant: explanation and a blocked submission
+# run:  python -m loan_assistant --script demo/F7.txt --trace
+
+I earn 20k per month and want 2 lakh for 3 years
+submit

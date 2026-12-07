@@ -1,0 +1,8 @@
+# UC2 - Guided multi-turn slot filling with a missing detail and an invalid value
+# run:  python -m loan_assistant --script demo/UC2.txt --trace
+
+I need a loan
+50000
+₹30,000
+5 lakh
+3 years

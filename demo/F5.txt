@@ -1,0 +1,6 @@
+# F5 - Ambiguous reference: 'make it 5' with no unit
+# run:  python -m loan_assistant --script demo/F5.txt --trace
+
+I earn 80,000 a month and need a 6 lakh loan for 4 years
+make it 5
+5 years

@@ -1,0 +1,8 @@
+# UC5 - Confirm-then-submit (write action) and application status lookup
+# run:  python -m loan_assistant --script demo/UC5.txt --trace
+
+I earn 90k a month. I need 8 lakh for 5 years
+submit it
+yes
+status LN-100004
+summary

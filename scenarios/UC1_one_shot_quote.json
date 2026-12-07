@@ -1,0 +1,26 @@
+{
+  "id": "UC1",
+  "title": "One-shot quote from a single multi-detail message",
+  "kind": "use_case",
+  "goal": "Get an EMI and an eligibility verdict without answering any follow-up question.",
+  "prior_context": "None - brand-new conversation.",
+  "expected_action": "NLU extracts income, amount and tenure from one sentence (memory: 3 slots filled). Tools: lookup_interest_rate -> calculate_emi -> check_eligibility.",
+  "expected_response": "A quote with rate 11.50%, EMI ₹15,653, total interest ₹1,51,344, EMI = 19.6% of income and the verdict ELIGIBLE with the rule IDs checked.",
+  "success_condition": "All three slots extracted from the one message; EMI equals the independently computed reference ₹15,653; verdict ELIGIBLE; the assistant asks no further question.",
+  "turns": [
+    {
+      "user": "I earn 80,000 a month and need a 6 lakh loan for 4 years",
+      "expect": {
+        "stage": "QUOTED",
+        "slots": {"monthly_income": 80000, "loan_amount": 600000, "tenure_months": 48},
+        "quote": {"emi": 15653, "annual_rate_pct": "11.50", "slab_id": "RC-2", "total_payable": 751344, "total_interest": 151344, "emi_to_income_pct": "19.6", "eligible": true},
+        "tools": ["lookup_interest_rate", "calculate_emi", "check_eligibility"],
+        "awaiting": null,
+        "writes": 0,
+        "acts_include": ["provide_details"],
+        "reply_contains": ["Got it — monthly income ₹80,000, loan amount ₹6,00,000, tenure 48 months (4 years).", "Monthly EMI : ₹15,653", "11.50% p.a.", "19.6% of ₹80,000/month", "ELIGIBLE ✓"],
+        "reply_not_contains": ["NOT ELIGIBLE", "How much", "What is your"]
+      }
+    }
+  ]
+}

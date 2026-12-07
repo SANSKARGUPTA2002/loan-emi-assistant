@@ -1,0 +1,5 @@
+# E2 - Range instead of a value ('between 5 and 7 lakh')
+# run:  python -m loan_assistant --script demo/E2.txt --trace
+
+I need between 5 and 7 lakh
+6 lakh

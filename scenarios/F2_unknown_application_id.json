@@ -1,0 +1,27 @@
+{
+  "id": "F2",
+  "title": "No matching record: unknown application ID",
+  "kind": "failure",
+  "goal": "Looking up an application that does not exist must say so plainly and must not invent a status.",
+  "prior_context": "New conversation. The mock database holds three seeded synthetic applications (LN-100001..LN-100003).",
+  "expected_action": "get_application_status is called; it raises record_not_found for LN-999999 and finds the seeded LN-100002.",
+  "expected_response": "'I couldn't find an application with ID LN-999999 ...'; then the real record for LN-100002 marked as a synthetic sample.",
+  "success_condition": "No status is shown for the unknown ID; the seeded record is reported with its true stored status UNDER_REVIEW.",
+  "turns": [
+    {
+      "user": "status LN-999999",
+      "expect": {
+        "tools": ["get_application_status"],
+        "reply_contains": ["I couldn't find an application with ID LN-999999"],
+        "reply_not_contains": ["Status  :", "SUBMITTED", "UNDER_REVIEW"]
+      }
+    },
+    {
+      "user": "what is the status of LN-100002?",
+      "expect": {
+        "tools": ["get_application_status"],
+        "reply_contains": ["Application LN-100002 was found", "Status  : UNDER_REVIEW", "synthetic sample record", "₹12,00,000 for 60 months (5 years) at 12.50% — EMI ₹26,998"]
+      }
+    }
+  ]
+}

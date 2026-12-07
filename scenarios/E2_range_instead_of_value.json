@@ -1,0 +1,29 @@
+{
+  "id": "E2",
+  "title": "Range instead of a value ('between 5 and 7 lakh')",
+  "kind": "edge",
+  "goal": "A range is not a value: the assistant must ask for one exact figure instead of picking an end or averaging.",
+  "prior_context": "New conversation.",
+  "expected_action": "NLU flags range_ambiguity and extracts nothing; the DM asks which single value to use and waits on the loan-amount slot.",
+  "expected_response": "'I need one exact value, not a range (5–7 lakh)'.",
+  "success_condition": "No slot is filled from the range; the next bare '6 lakh' is read as the loan amount (not as income).",
+  "turns": [
+    {
+      "user": "I need between 5 and 7 lakh",
+      "expect": {
+        "slots": {"monthly_income": null, "loan_amount": null, "tenure_months": null},
+        "tools": [],
+        "awaiting": "slot:loan_amount",
+        "reply_contains": ["I need one exact value, not a range (5–7 lakh)"]
+      }
+    },
+    {
+      "user": "6 lakh",
+      "expect": {
+        "slots": {"monthly_income": null, "loan_amount": 600000},
+        "awaiting": "slot:monthly_income",
+        "reply_contains": ["Got it — loan amount ₹6,00,000."]
+      }
+    }
+  ]
+}

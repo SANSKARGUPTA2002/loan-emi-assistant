@@ -1,0 +1,63 @@
+{
+  "id": "UC2",
+  "title": "Guided multi-turn slot filling with a missing detail and an invalid value",
+  "kind": "use_case",
+  "goal": "Be guided, one question at a time, to a quote when the user starts with only 'I need a loan'; an invalid amount must be rejected with the rule that was broken.",
+  "prior_context": "None - brand-new conversation; every later turn depends on the state saved by the earlier turns.",
+  "expected_action": "State machine asks for the first missing slot each turn (memory: slots + 'awaiting'); validation against R-AMT-01 rejects ₹30,000; after the third detail the three tools run.",
+  "expected_response": "Questions for income, amount, tenure in that order; a rule-citing correction request for ₹30,000; then a quote with EMI ₹16,488 (ELIGIBLE).",
+  "success_condition": "Exactly the missing slot is asked for each turn; the invalid amount is NOT stored; state survives 5 turns; final EMI equals the reference ₹16,488.",
+  "turns": [
+    {
+      "user": "I need a loan",
+      "expect": {
+        "stage": "COLLECTING",
+        "slots": {"monthly_income": null, "loan_amount": null, "tenure_months": null},
+        "tools": [],
+        "awaiting": "slot:monthly_income",
+        "reply_contains": ["What is your gross monthly income"]
+      }
+    },
+    {
+      "user": "50000",
+      "expect": {
+        "stage": "COLLECTING",
+        "slots": {"monthly_income": 50000, "loan_amount": null, "tenure_months": null},
+        "tools": [],
+        "awaiting": "slot:loan_amount",
+        "reply_contains": ["Got it — monthly income ₹50,000.", "How much do you want to borrow?"]
+      }
+    },
+    {
+      "user": "₹30,000",
+      "expect": {
+        "stage": "COLLECTING",
+        "slots": {"monthly_income": 50000, "loan_amount": null},
+        "tools": [],
+        "awaiting": "slot:loan_amount",
+        "reply_contains": ["₹30,000 is below the minimum loan amount of ₹50,000", "R-AMT-01", "between ₹50,000 and ₹25,00,000"]
+      }
+    },
+    {
+      "user": "5 lakh",
+      "expect": {
+        "stage": "COLLECTING",
+        "slots": {"monthly_income": 50000, "loan_amount": 500000, "tenure_months": null},
+        "tools": [],
+        "awaiting": "slot:tenure_months",
+        "reply_contains": ["Got it — loan amount ₹5,00,000.", "For how long would you like to repay"]
+      }
+    },
+    {
+      "user": "3 years",
+      "expect": {
+        "stage": "QUOTED",
+        "slots": {"monthly_income": 50000, "loan_amount": 500000, "tenure_months": 36},
+        "quote": {"emi": 16488, "annual_rate_pct": "11.50", "eligible": true, "emi_to_income_pct": "33.0"},
+        "tools": ["lookup_interest_rate", "calculate_emi", "check_eligibility"],
+        "awaiting": null,
+        "reply_contains": ["Monthly EMI : ₹16,488", "ELIGIBLE ✓"]
+      }
+    }
+  ]
+}

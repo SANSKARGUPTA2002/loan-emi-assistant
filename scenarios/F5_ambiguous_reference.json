@@ -1,0 +1,32 @@
+{
+  "id": "F5",
+  "title": "Ambiguous reference: 'make it 5' with no unit",
+  "kind": "failure",
+  "goal": "A change request whose target is unclear must trigger a clarifying question and must not silently change the quote.",
+  "prior_context": "Quote for ₹80,000/month, ₹6,00,000, 48 months is on screen.",
+  "expected_action": "NLU reports ambiguous_numbers; no slot changes; no tool calls (the quote is not recomputed). A follow-up '5 years' is then resolved normally.",
+  "expected_response": "'I'm not sure what “5” refers to. Please add a unit ...'; after '5 years' a re-priced quote at 12.50%.",
+  "success_condition": "Slots and quote identical before and after the ambiguous turn; zero tool calls on that turn; the follow-up changes only the tenure and EMI becomes ₹13,499.",
+  "turns": [
+    {"user": "I earn 80,000 a month and need a 6 lakh loan for 4 years", "expect": {"stage": "QUOTED", "quote": {"emi": 15653}}},
+    {
+      "user": "make it 5",
+      "expect": {
+        "stage": "QUOTED",
+        "slots": {"monthly_income": 80000, "loan_amount": 600000, "tenure_months": 48},
+        "quote": {"emi": 15653, "eligible": true},
+        "tools": [],
+        "reply_contains": ["I'm not sure what “5” refers to", "Please add a unit"]
+      }
+    },
+    {
+      "user": "5 years",
+      "expect": {
+        "stage": "QUOTED",
+        "slots": {"loan_amount": 600000, "tenure_months": 60},
+        "quote": {"emi": 13499, "annual_rate_pct": "12.50", "eligible": true},
+        "tools": ["lookup_interest_rate", "calculate_emi", "check_eligibility"]
+      }
+    }
+  ]
+}

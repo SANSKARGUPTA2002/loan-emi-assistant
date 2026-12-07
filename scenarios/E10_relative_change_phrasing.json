@@ -1,0 +1,51 @@
+{
+  "id": "E10",
+  "title": "Relative changes: direction and unit are never guessed",
+  "kind": "edge",
+  "goal": "'extend the tenure by 2' has no unit (months or years?) and 'change it by 2 lakh' has no direction; the assistant must ask instead of guessing, and natural phrasings such as 'bring it down by 1 lakh' must be applied in the stated direction.",
+  "prior_context": "Eligible quote ₹80,000/month, ₹6,00,000, 48 months (EMI ₹15,653).",
+  "expected_action": "Ambiguous relative changes are clarified without any tool call or state change; 'by 2 years' and 'bring it down by 1 lakh' are applied relative to the current values and only the dependent values (rate for a new tenure, EMI, eligibility) are recomputed.",
+  "expected_response": "'“2” needs a unit', 'Should I increase or reduce the loan amount by 2 lakh?', then updated quotes (EMI ₹11,887 for 72 months; ₹9,906 for ₹5,00,000 over 72 months).",
+  "success_condition": "The two ambiguous messages change nothing; the tenure becomes 72 months (4 + 2 years) and the amount ₹5,00,000 (6 − 1 lakh); every EMI equals the independent reference value.",
+  "turns": [
+    {"user": "I earn 80,000 a month and need a 6 lakh loan for 4 years", "expect": {"stage": "QUOTED", "quote": {"emi": 15653, "eligible": true}}},
+    {
+      "user": "extend the tenure by 2",
+      "expect": {
+        "stage": "QUOTED",
+        "tools": [],
+        "slots": {"monthly_income": 80000, "loan_amount": 600000, "tenure_months": 48},
+        "reply_contains": ["needs a unit"]
+      }
+    },
+    {
+      "user": "extend the tenure by 2 years",
+      "expect": {
+        "stage": "QUOTED",
+        "tools": ["lookup_interest_rate", "calculate_emi", "check_eligibility"],
+        "slots": {"monthly_income": 80000, "loan_amount": 600000, "tenure_months": 72},
+        "quote": {"emi": 11887, "eligible": true},
+        "reply_contains": ["Updated tenure: 48 months (4 years) → 72 months (6 years)."]
+      }
+    },
+    {
+      "user": "change it by 2 lakh",
+      "expect": {
+        "stage": "QUOTED",
+        "tools": [],
+        "slots": {"monthly_income": 80000, "loan_amount": 600000, "tenure_months": 72},
+        "reply_contains": ["Should I increase or reduce the loan amount by 2 lakh?"]
+      }
+    },
+    {
+      "user": "bring it down by 1 lakh",
+      "expect": {
+        "stage": "QUOTED",
+        "tools": ["calculate_emi", "check_eligibility"],
+        "slots": {"monthly_income": 80000, "loan_amount": 500000, "tenure_months": 72},
+        "quote": {"emi": 9906, "eligible": true},
+        "reply_contains": ["Updated loan amount: ₹6,00,000 → ₹5,00,000."]
+      }
+    }
+  ]
+}

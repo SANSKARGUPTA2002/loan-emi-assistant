@@ -1,0 +1,32 @@
+{
+  "id": "E3",
+  "title": "Empty, whitespace-only and nonsense input",
+  "kind": "edge",
+  "goal": "Input that carries no meaning must never crash the assistant or change the state; the user is told what to do next.",
+  "prior_context": "New conversation.",
+  "expected_action": "Input handling short-circuits empty text; NLU returns 'unknown' for gibberish; no tool is called; after two failures the reply adds example phrases.",
+  "expected_response": "'I didn't receive any text', then 'Sorry, I didn't understand that' (with examples on the second miss) - each followed by the open question.",
+  "success_condition": "Three inputs, zero exceptions, zero tool calls, all slots still empty, the question about income is always repeated.",
+  "turns": [
+    {
+      "user": "",
+      "expect": {
+        "tools": [],
+        "slots": {"monthly_income": null, "loan_amount": null, "tenure_months": null},
+        "reply_contains": ["I didn't receive any text", "What is your gross monthly income"]
+      }
+    },
+    {"user": "     ", "expect": {"tools": [], "reply_contains": ["I didn't receive any text"]}},
+    {
+      "user": "asdf qwerty",
+      "expect": {
+        "tools": [],
+        "acts_include": ["unknown"],
+        "slots": {"monthly_income": null},
+        "reply_contains": ["Sorry, I didn't understand that.", "What is your gross monthly income"],
+        "reply_not_contains": ["Examples:"]
+      }
+    },
+    {"user": "zzz ???", "expect": {"tools": [], "reply_contains": ["Sorry, I didn't understand that.", "Examples:"]}}
+  ]
+}

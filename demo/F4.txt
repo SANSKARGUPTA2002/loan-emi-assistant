@@ -1,0 +1,5 @@
+# F4 - Out-of-scope request
+# run:  python -m loan_assistant --script demo/F4.txt --trace
+
+what's the weather today?
+tell me a joke

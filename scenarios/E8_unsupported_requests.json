@@ -1,0 +1,28 @@
+{
+  "id": "E8",
+  "title": "Understood but unsupported: custom interest rate and EMI-budget planning",
+  "kind": "edge",
+  "goal": "Requests the assistant cannot honour (override the rate, plan backwards from an EMI budget) must be declined explicitly rather than silently ignored.",
+  "prior_context": "New conversation.",
+  "expected_action": "NLU raises rate_override / emi_budget flags; no tool call; no slot is filled from the figures in the message.",
+  "expected_response": "'The interest rate comes from the sample rate card ... can't be overridden here' and 'I can't plan backwards from an EMI budget yet'.",
+  "success_condition": "Both requests are explicitly declined; the 9% and ₹20,000 figures are not stored as income, amount or tenure.",
+  "turns": [
+    {
+      "user": "what if the rate is 9%?",
+      "expect": {
+        "tools": [],
+        "slots": {"monthly_income": null, "loan_amount": null, "tenure_months": null},
+        "reply_contains": ["can't be overridden here", "12–24 months: 10.50% p.a. (RC-1)"]
+      }
+    },
+    {
+      "user": "I can afford an EMI of 20k",
+      "expect": {
+        "tools": [],
+        "slots": {"monthly_income": null, "loan_amount": null, "tenure_months": null},
+        "reply_contains": ["I can't plan backwards from an EMI budget yet"]
+      }
+    }
+  ]
+}

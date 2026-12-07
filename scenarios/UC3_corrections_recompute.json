@@ -1,0 +1,41 @@
+{
+  "id": "UC3",
+  "title": "User corrections: amount then tenure, with dependent values re-checked",
+  "kind": "use_case",
+  "goal": "Change the loan amount and then the tenure after seeing a quote; everything that depends on the change must be recomputed and the verdict must follow.",
+  "prior_context": "Turn 1 produces the UC1 quote (₹80,000/month, ₹6,00,000, 48 months). Turns 2-3 are follow-ups resolved against that state.",
+  "expected_action": "'make it 15 lakh instead' updates only loan_amount; the rate is reused (tenure unchanged) so only calculate_emi and check_eligibility run. 'what about 6 years?' updates only tenure; the rate is looked up again (new slab).",
+  "expected_response": "Turn 2: EMI ₹39,134 (48.9% of income) -> NOT ELIGIBLE (R-FOIR-01) with alternatives: up to ₹12,26,000 at 48 months, or 65 months for ₹15,00,000. Turn 3: rate 12.50%, EMI ₹29,717 -> ELIGIBLE, with a before/after diff.",
+  "success_condition": "Only the named slot changes; unchanged slots persist; tool calls match the dependency rule; EMI values equal the references ₹39,134 and ₹29,717; the verdict flips to NOT ELIGIBLE and back to ELIGIBLE; alternatives equal ₹12,26,000 and 65 months.",
+  "turns": [
+    {
+      "user": "I earn 80,000 a month and need a 6 lakh loan for 4 years",
+      "expect": {
+        "stage": "QUOTED",
+        "slots": {"monthly_income": 80000, "loan_amount": 600000, "tenure_months": 48},
+        "quote": {"emi": 15653, "eligible": true}
+      }
+    },
+    {
+      "user": "make it 15 lakh instead",
+      "expect": {
+        "stage": "QUOTED",
+        "slots": {"monthly_income": 80000, "loan_amount": 1500000, "tenure_months": 48},
+        "quote": {"emi": 39134, "annual_rate_pct": "11.50", "eligible": false, "emi_to_income_pct": "48.9", "max_amount_same_tenure": 1226000, "min_tenure_same_amount": 65},
+        "tools": ["calculate_emi", "check_eligibility"],
+        "acts_include": ["correct_details"],
+        "reply_contains": ["Updated loan amount: ₹6,00,000 → ₹15,00,000.", "the rate is unchanged", "EMI: ₹15,653 → ₹39,134", "NOT ELIGIBLE ✗", "R-FOIR-01", "borrow up to ₹12,26,000", "65 months (5 years 5 months)"]
+      }
+    },
+    {
+      "user": "what about 6 years?",
+      "expect": {
+        "stage": "QUOTED",
+        "slots": {"monthly_income": 80000, "loan_amount": 1500000, "tenure_months": 72},
+        "quote": {"emi": 29717, "annual_rate_pct": "12.50", "slab_id": "RC-3", "eligible": true, "emi_to_income_pct": "37.1"},
+        "tools": ["lookup_interest_rate", "calculate_emi", "check_eligibility"],
+        "reply_contains": ["Updated tenure: 48 months (4 years) → 72 months (6 years).", "looked up again for the new tenure", "Interest rate: 11.50% → 12.50%", "EMI: ₹39,134 → ₹29,717", "NOT ELIGIBLE ✗ → ELIGIBLE ✓"]
+      }
+    }
+  ]
+}

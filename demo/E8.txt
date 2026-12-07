@@ -1,0 +1,5 @@
+# E8 - Understood but unsupported: custom interest rate and EMI-budget planning
+# run:  python -m loan_assistant --script demo/E8.txt --trace
+
+what if the rate is 9%?
+I can afford an EMI of 20k

@@ -1,0 +1,31 @@
+{
+  "id": "F7",
+  "title": "Ineligible applicant: explanation and a blocked submission",
+  "kind": "failure",
+  "goal": "When the applicant fails a rule that cannot be fixed by changing the amount or tenure, say so, and refuse to submit.",
+  "prior_context": "New conversation.",
+  "expected_action": "check_eligibility returns eligible=false (R-INC-01). 'submit' is refused without calling any write tool.",
+  "expected_response": "NOT ELIGIBLE with R-INC-01 and the note that no change of amount or tenure can fix it; then 'I can't submit this quote because it isn't eligible'.",
+  "success_condition": "Verdict NOT ELIGIBLE; no alternatives offered for R-INC-01; zero tool calls and zero writes on the submit turn.",
+  "turns": [
+    {
+      "user": "I earn 20k per month and want 2 lakh for 3 years",
+      "expect": {
+        "stage": "QUOTED",
+        "quote": {"emi": 6595, "eligible": false, "max_amount_same_tenure": null, "min_tenure_same_amount": null},
+        "reply_contains": ["NOT ELIGIBLE ✗", "R-INC-01", "No change to the amount or tenure can fix R-INC-01"],
+        "reply_not_contains": ["What would work"]
+      }
+    },
+    {
+      "user": "submit",
+      "expect": {
+        "stage": "QUOTED",
+        "tools": [],
+        "writes": 0,
+        "applications": [],
+        "reply_contains": ["I can't submit this quote because it isn't eligible (R-INC-01)"]
+      }
+    }
+  ]
+}

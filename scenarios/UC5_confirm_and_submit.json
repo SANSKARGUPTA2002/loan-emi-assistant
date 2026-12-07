@@ -1,0 +1,59 @@
+{
+  "id": "UC5",
+  "title": "Confirm-then-submit (write action) and application status lookup",
+  "kind": "use_case",
+  "goal": "Turn an eligible quote into a (mock) loan application, only after explicit confirmation, and verify it by looking it up.",
+  "prior_context": "Turn 1 produces an eligible quote (₹90,000/month, ₹8,00,000, 60 months).",
+  "expected_action": "'submit' makes the assistant ask for confirmation and calls NO write tool. 'yes' calls submit_application (write, confirmed=True) which returns an application ID; get_application_status (lookup) then finds the stored record and a seeded synthetic one.",
+  "expected_response": "Confirmation summary; then 'Done' with application ID LN-100004 and status SUBMITTED; then the stored details; then the seeded record LN-100001.",
+  "success_condition": "Zero writes before the user says yes, exactly one write after; the ID shown (LN-100004) equals the backend record; the status lookup returns the same figures (EMI ₹17,998); the user can review a summary at the end.",
+  "turns": [
+    {
+      "user": "I earn 90k a month. I need 8 lakh for 5 years",
+      "expect": {
+        "stage": "QUOTED",
+        "quote": {"emi": 17998, "annual_rate_pct": "12.50", "eligible": true, "emi_to_income_pct": "20.0"},
+        "writes": 0
+      }
+    },
+    {
+      "user": "submit it",
+      "expect": {
+        "stage": "CONFIRMING",
+        "tools": [],
+        "writes": 0,
+        "awaiting": "confirm_submit",
+        "applications": [],
+        "reply_contains": ["Please confirm.", "₹8,00,000 for 60 months (5 years) at 12.50% p.a. — EMI ₹17,998", "Reply “yes” to confirm"],
+        "reply_not_contains": ["Application ID"]
+      }
+    },
+    {
+      "user": "yes",
+      "expect": {
+        "stage": "SUBMITTED",
+        "tools": ["submit_application"],
+        "writes": 1,
+        "applications": ["LN-100004"],
+        "awaiting": null,
+        "reply_contains": ["Application ID : LN-100004", "Status         : SUBMITTED (mock system)", "EMI ₹17,998", "2026-11-30T10:00:00"]
+      }
+    },
+    {
+      "user": "status LN-100004",
+      "expect": {
+        "tools": ["get_application_status"],
+        "writes": 1,
+        "reply_contains": ["Application LN-100004 was found", "Status  : SUBMITTED", "EMI ₹17,998", "created in this system"]
+      }
+    },
+    {
+      "user": "summary",
+      "expect": {
+        "stage": "SUBMITTED",
+        "tools": [],
+        "reply_contains": ["Summary so far", "Monthly income", "₹90,000 per month", "EMI ₹17,998", "Applications : LN-100004"]
+      }
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+# E1 - Invalid values: too large, too long, negative and zero
+# run:  python -m loan_assistant --script demo/E1.txt --trace
+
+I earn 80k a month, need 40 lakh for 10 years
+-5 lakh
+6 lakh
+0 months
+4 years

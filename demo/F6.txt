@@ -1,0 +1,5 @@
+# F6 - Service outage while computing the quote: details kept, retry works
+# run:  python -m loan_assistant --script demo/F6.txt --trace --fail calculate_emi:1
+
+I earn 90k a month. I need 8 lakh for 5 years
+retry

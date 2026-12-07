@@ -1,0 +1,6 @@
+# E7 - Relative change that would give an invalid value
+# run:  python -m loan_assistant --script demo/E7.txt --trace
+
+I earn 90k a month. I need 10 lakh for 5 years
+reduce it by 50 lakh
+increase the loan by 2 lakh

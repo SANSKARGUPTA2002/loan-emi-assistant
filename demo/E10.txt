@@ -1,0 +1,8 @@
+# E10 - Relative changes: direction and unit are never guessed
+# run:  python -m loan_assistant --script demo/E10.txt --trace
+
+I earn 80,000 a month and need a 6 lakh loan for 4 years
+extend the tenure by 2
+extend the tenure by 2 years
+change it by 2 lakh
+bring it down by 1 lakh

@@ -1,0 +1,32 @@
+{
+  "id": "E7",
+  "title": "Relative change that would give an invalid value",
+  "kind": "edge",
+  "goal": "'Reduce it by 50 lakh' on a ₹10 lakh loan would give a negative amount; the assistant must refuse the change, explain why, and keep the existing quote.",
+  "prior_context": "Quote for ₹90,000/month, ₹10,00,000, 60 months (EMI ₹22,498).",
+  "expected_action": "NLU reads a relative 'sub' change on the loan amount; the DM computes the result, validation fails, nothing is changed and no tool is called.",
+  "expected_response": "'Reducing the loan amount by ₹50,00,000 (from ₹10,00,000) would give -₹40,00,000, which isn't allowed ...'.",
+  "success_condition": "Slots and quote unchanged; zero tool calls on the refused turn; the message states the result that would have occurred.",
+  "turns": [
+    {"user": "I earn 90k a month. I need 10 lakh for 5 years", "expect": {"stage": "QUOTED", "quote": {"emi": 22498, "eligible": true}}},
+    {
+      "user": "reduce it by 50 lakh",
+      "expect": {
+        "stage": "QUOTED",
+        "slots": {"loan_amount": 1000000},
+        "quote": {"emi": 22498},
+        "tools": [],
+        "reply_contains": ["Reducing the loan amount by ₹50,00,000 (from ₹10,00,000) would give -₹40,00,000, which isn't allowed"]
+      }
+    },
+    {
+      "user": "increase the loan by 2 lakh",
+      "expect": {
+        "slots": {"loan_amount": 1200000},
+        "quote": {"eligible": true},
+        "tools": ["calculate_emi", "check_eligibility"],
+        "reply_contains": ["Updated loan amount: ₹10,00,000 → ₹12,00,000."]
+      }
+    }
+  ]
+}
