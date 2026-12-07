@@ -1,0 +1,2709 @@
+{
+ "_meta": "Hand-labelled utterances for the rule-based NLU. Gold labels were written from the utterance text, not from system output. known_limitation cases are expected misses.",
+ "cases": [
+  {
+   "id": "N001",
+   "group": "A",
+   "text": "I earn 80,000 a month and need a 6 lakh loan for 4 years",
+   "ctx": {},
+   "gold": {
+    "entities": [
+     {
+      "slot": "monthly_income",
+      "value": 80000
+     },
+     {
+      "slot": "loan_amount",
+      "value": 600000
+     },
+     {
+      "slot": "tenure_months",
+      "value": 48
+     }
+    ],
+    "acts": [
+     "provide_details"
+    ]
+   }
+  },
+  {
+   "id": "N002",
+   "group": "A",
+   "text": "income 60k per month, loan 7 lakh, 5 years",
+   "ctx": {},
+   "gold": {
+    "entities": [
+     {
+      "slot": "monthly_income",
+      "value": 60000
+     },
+     {
+      "slot": "loan_amount",
+      "value": 700000
+     },
+     {
+      "slot": "tenure_months",
+      "value": 60
+     }
+    ],
+    "acts": [
+     "provide_details"
+    ]
+   }
+  },
+  {
+   "id": "N003",
+   "group": "A",
+   "text": "My salary is 90k per month, I want 8 lakh for 5 years",
+   "ctx": {},
+   "gold": {
+    "entities": [
+     {
+      "slot": "monthly_income",
+      "value": 90000
+     },
+     {
+      "slot": "loan_amount",
+      "value": 800000
+     },
+     {
+      "slot": "tenure_months",
+      "value": 60
+     }
+    ],
+    "acts": [
+     "provide_details"
+    ]
+   }
+  },
+  {
+   "id": "N004",
+   "group": "A",
+   "text": "I'd like to borrow ₹5,00,000 over 36 months, my monthly income is ₹55,000",
+   "ctx": {},
+   "gold": {
+    "entities": [
+     {
+      "slot": "monthly_income",
+      "value": 55000
+     },
+     {
+      "slot": "loan_amount",
+      "value": 500000
+     },
+     {
+      "slot": "tenure_months",
+      "value": 36
+     }
+    ],
+    "acts": [
+     "provide_details"
+    ]
+   }
+  },
+  {
+   "id": "N005",
+   "group": "A",
+   "text": "need 3 lakhs for 2 yrs. salary 45000 monthly",
+   "ctx": {},
+   "gold": {
+    "entities": [
+     {
+      "slot": "monthly_income",
+      "value": 45000
+     },
+     {
+      "slot": "loan_amount",
+      "value": 300000
+     },
+     {
+      "slot": "tenure_months",
+      "value": 24
+     }
+    ],
+    "acts": [
+     "provide_details"
+    ]
+   }
+  },
+  {
+   "id": "N006",
+   "group": "A",
+   "text": "Take-home 70k a month. Looking for 10 lakh, 7 years",
+   "ctx": {},
+   "gold": {
+    "entities": [
+     {
+      "slot": "monthly_income",
+      "value": 70000
+     },
+     {
+      "slot": "loan_amount",
+      "value": 1000000
+     },
+     {
+      "slot": "tenure_months",
+      "value": 84
+     }
+    ],
+    "acts": [
+     "provide_details"
+    ]
+   }
+  },
+  {
+   "id": "N007",
+   "group": "A",
+   "text": "I make 12 LPA and want 10 lakhs over 5 years",
+   "ctx": {},
+   "gold": {
+    "entities": [
+     {
+      "slot": "monthly_income",
+      "value": 100000
+     },
+     {
+      "slot": "loan_amount",
+      "value": 1000000
+     },
+     {
+      "slot": "tenure_months",
+      "value": 60
+     }
+    ],
+    "acts": [
+     "provide_details"
+    ]
+   }
+  },
+  {
+   "id": "N008",
+   "group": "A",
+   "text": "I earn 1.2 lakh per month, loan of 15 lakh for 6 years",
+   "ctx": {},
+   "gold": {
+    "entities": [
+     {
+      "slot": "monthly_income",
+      "value": 120000
+     },
+     {
+      "slot": "loan_amount",
+      "value": 1500000
+     },
+     {
+      "slot": "tenure_months",
+      "value": 72
+     }
+    ],
+    "acts": [
+     "provide_details"
+    ]
+   }
+  },
+  {
+   "id": "N009",
+   "group": "A",
+   "text": "can I get 4 lakh for 3 years? I earn 50000 per month",
+   "ctx": {},
+   "gold": {
+    "entities": [
+     {
+      "slot": "monthly_income",
+      "value": 50000
+     },
+     {
+      "slot": "loan_amount",
+      "value": 400000
+     },
+     {
+      "slot": "tenure_months",
+      "value": 36
+     }
+    ],
+    "acts": [
+     "provide_details"
+    ]
+   }
+  },
+  {
+   "id": "N010",
+   "group": "A",
+   "text": "Loan amount 250000, tenure 24 months, income 40000 monthly",
+   "ctx": {},
+   "gold": {
+    "entities": [
+     {
+      "slot": "monthly_income",
+      "value": 40000
+     },
+     {
+      "slot": "loan_amount",
+      "value": 250000
+     },
+     {
+      "slot": "tenure_months",
+      "value": 24
+     }
+    ],
+    "acts": [
+     "provide_details"
+    ]
+   }
+  },
+  {
+   "id": "N011",
+   "group": "A",
+   "text": "I want to take a personal loan of 2.5 lakh for 18 months; I earn 35k monthly",
+   "ctx": {},
+   "gold": {
+    "entities": [
+     {
+      "slot": "monthly_income",
+      "value": 35000
+     },
+     {
+      "slot": "loan_amount",
+      "value": 250000
+     },
+     {
+      "slot": "tenure_months",
+      "value": 18
+     }
+    ],
+    "acts": [
+     "provide_details"
+    ]
+   }
+  },
+  {
+   "id": "N012",
+   "group": "A",
+   "text": "5 lakh for 3 years",
+   "ctx": {},
+   "gold": {
+    "entities": [
+     {
+      "slot": "loan_amount",
+      "value": 500000
+     },
+     {
+      "slot": "tenure_months",
+      "value": 36
+     }
+    ],
+    "acts": [
+     "provide_details"
+    ]
+   }
+  },
+  {
+   "id": "N013",
+   "group": "A",
+   "text": "6 lakh, 4 years",
+   "ctx": {},
+   "gold": {
+    "entities": [
+     {
+      "slot": "loan_amount",
+      "value": 600000
+     },
+     {
+      "slot": "tenure_months",
+      "value": 48
+     }
+    ],
+    "acts": [
+     "provide_details"
+    ]
+   }
+  },
+  {
+   "id": "N014",
+   "group": "A",
+   "text": "EMI for 6 lakh over 4 years",
+   "ctx": {},
+   "gold": {
+    "entities": [
+     {
+      "slot": "loan_amount",
+      "value": 600000
+     },
+     {
+      "slot": "tenure_months",
+      "value": 48
+     }
+    ],
+    "acts": [
+     "provide_details"
+    ]
+   }
+  },
+  {
+   "id": "N015",
+   "group": "A",
+   "text": "calculate emi for 6 lakh, 4 years, salary 70000 monthly",
+   "ctx": {},
+   "gold": {
+    "entities": [
+     {
+      "slot": "monthly_income",
+      "value": 70000
+     },
+     {
+      "slot": "loan_amount",
+      "value": 600000
+     },
+     {
+      "slot": "tenure_months",
+      "value": 48
+     }
+    ],
+    "acts": [
+     "provide_details"
+    ]
+   }
+  },
+  {
+   "id": "N016",
+   "group": "A",
+   "text": "ten lakh for five years, I earn fifty thousand a month",
+   "ctx": {},
+   "gold": {
+    "entities": [
+     {
+      "slot": "monthly_income",
+      "value": 50000
+     },
+     {
+      "slot": "loan_amount",
+      "value": 1000000
+     },
+     {
+      "slot": "tenure_months",
+      "value": 60
+     }
+    ],
+    "acts": [
+     "provide_details"
+    ]
+   }
+  },
+  {
+   "id": "N017",
+   "group": "A",
+   "text": "I earn one and a half lakh a month and want twenty lakh for seven years",
+   "ctx": {},
+   "gold": {
+    "entities": [
+     {
+      "slot": "monthly_income",
+      "value": 150000
+     },
+     {
+      "slot": "loan_amount",
+      "value": 2000000
+     },
+     {
+      "slot": "tenure_months",
+      "value": 84
+     }
+    ],
+    "acts": [
+     "provide_details"
+    ]
+   }
+  },
+  {
+   "id": "N018",
+   "group": "A",
+   "text": "need 8L for 60 months, salary 95k pm",
+   "ctx": {},
+   "gold": {
+    "entities": [
+     {
+      "slot": "monthly_income",
+      "value": 95000
+     },
+     {
+      "slot": "loan_amount",
+      "value": 800000
+     },
+     {
+      "slot": "tenure_months",
+      "value": 60
+     }
+    ],
+    "acts": [
+     "provide_details"
+    ]
+   }
+  },
+  {
+   "id": "N019",
+   "group": "A",
+   "text": "income is 85000 per month. I need 12 lakh. 5 years",
+   "ctx": {},
+   "gold": {
+    "entities": [
+     {
+      "slot": "monthly_income",
+      "value": 85000
+     },
+     {
+      "slot": "loan_amount",
+      "value": 1200000
+     },
+     {
+      "slot": "tenure_months",
+      "value": 60
+     }
+    ],
+    "acts": [
+     "provide_details"
+    ]
+   }
+  },
+  {
+   "id": "N020",
+   "group": "A",
+   "text": "Please check eligibility for a 9 lakh loan, 4.5 years, I get 1 lakh per month",
+   "ctx": {},
+   "gold": {
+    "entities": [
+     {
+      "slot": "monthly_income",
+      "value": 100000
+     },
+     {
+      "slot": "loan_amount",
+      "value": 900000
+     },
+     {
+      "slot": "tenure_months",
+      "value": 54
+     }
+    ],
+    "acts": [
+     "provide_details"
+    ]
+   }
+  },
+  {
+   "id": "N021",
+   "group": "B",
+   "text": "50000",
+   "ctx": {
+    "stage": "COLLECTING",
+    "awaiting": {
+     "kind": "slot",
+     "slot": "monthly_income"
+    }
+   },
+   "gold": {
+    "entities": [
+     {
+      "slot": "monthly_income",
+      "value": 50000,
+      "needs_period": true
+     }
+    ],
+    "acts": [
+     "provide_details"
+    ]
+   }
+  },
+  {
+   "id": "N022",
+   "group": "B",
+   "text": "60k",
+   "ctx": {
+    "stage": "COLLECTING",
+    "awaiting": {
+     "kind": "slot",
+     "slot": "monthly_income"
+    }
+   },
+   "gold": {
+    "entities": [
+     {
+      "slot": "monthly_income",
+      "value": 60000,
+      "needs_period": true
+     }
+    ],
+    "acts": [
+     "provide_details"
+    ]
+   }
+  },
+  {
+   "id": "N023",
+   "group": "B",
+   "text": "12 lakh per year",
+   "ctx": {
+    "stage": "COLLECTING",
+    "awaiting": {
+     "kind": "slot",
+     "slot": "monthly_income"
+    }
+   },
+   "gold": {
+    "entities": [
+     {
+      "slot": "monthly_income",
+      "value": 100000
+     }
+    ],
+    "acts": [
+     "provide_details"
+    ]
+   }
+  },
+  {
+   "id": "N024",
+   "group": "B",
+   "text": "1.5 lakh a month",
+   "ctx": {
+    "stage": "COLLECTING",
+    "awaiting": {
+     "kind": "slot",
+     "slot": "monthly_income"
+    }
+   },
+   "gold": {
+    "entities": [
+     {
+      "slot": "monthly_income",
+      "value": 150000
+     }
+    ],
+    "acts": [
+     "provide_details"
+    ]
+   }
+  },
+  {
+   "id": "N025",
+   "group": "B",
+   "text": "5 lakh",
+   "ctx": {
+    "stage": "COLLECTING",
+    "awaiting": {
+     "kind": "slot",
+     "slot": "loan_amount"
+    }
+   },
+   "gold": {
+    "entities": [
+     {
+      "slot": "loan_amount",
+      "value": 500000
+     }
+    ],
+    "acts": [
+     "provide_details"
+    ]
+   }
+  },
+  {
+   "id": "N026",
+   "group": "B",
+   "text": "₹30,000",
+   "ctx": {
+    "stage": "COLLECTING",
+    "awaiting": {
+     "kind": "slot",
+     "slot": "loan_amount"
+    }
+   },
+   "gold": {
+    "entities": [
+     {
+      "slot": "loan_amount",
+      "value": 30000
+     }
+    ],
+    "acts": [
+     "provide_details"
+    ]
+   }
+  },
+  {
+   "id": "N027",
+   "group": "B",
+   "text": "750000",
+   "ctx": {
+    "stage": "COLLECTING",
+    "awaiting": {
+     "kind": "slot",
+     "slot": "loan_amount"
+    }
+   },
+   "gold": {
+    "entities": [
+     {
+      "slot": "loan_amount",
+      "value": 750000
+     }
+    ],
+    "acts": [
+     "provide_details"
+    ]
+   }
+  },
+  {
+   "id": "N028",
+   "group": "B",
+   "text": "2.5 lakhs",
+   "ctx": {
+    "stage": "COLLECTING",
+    "awaiting": {
+     "kind": "slot",
+     "slot": "loan_amount"
+    }
+   },
+   "gold": {
+    "entities": [
+     {
+      "slot": "loan_amount",
+      "value": 250000
+     }
+    ],
+    "acts": [
+     "provide_details"
+    ]
+   }
+  },
+  {
+   "id": "N029",
+   "group": "B",
+   "text": "3 years",
+   "ctx": {
+    "stage": "COLLECTING",
+    "awaiting": {
+     "kind": "slot",
+     "slot": "tenure_months"
+    }
+   },
+   "gold": {
+    "entities": [
+     {
+      "slot": "tenure_months",
+      "value": 36
+     }
+    ],
+    "acts": [
+     "provide_details"
+    ]
+   }
+  },
+  {
+   "id": "N030",
+   "group": "B",
+   "text": "36",
+   "ctx": {
+    "stage": "COLLECTING",
+    "awaiting": {
+     "kind": "slot",
+     "slot": "tenure_months"
+    }
+   },
+   "gold": {
+    "entities": [
+     {
+      "slot": "tenure_months",
+      "candidates": [
+       432,
+       36
+      ]
+     }
+    ],
+    "acts": [
+     "provide_details"
+    ]
+   }
+  },
+  {
+   "id": "N031",
+   "group": "B",
+   "text": "5",
+   "ctx": {
+    "stage": "COLLECTING",
+    "awaiting": {
+     "kind": "slot",
+     "slot": "tenure_months"
+    }
+   },
+   "gold": {
+    "entities": [
+     {
+      "slot": "tenure_months",
+      "candidates": [
+       60,
+       5
+      ]
+     }
+    ],
+    "acts": [
+     "provide_details"
+    ]
+   }
+  },
+  {
+   "id": "N032",
+   "group": "B",
+   "text": "18 months",
+   "ctx": {
+    "stage": "COLLECTING",
+    "awaiting": {
+     "kind": "slot",
+     "slot": "tenure_months"
+    }
+   },
+   "gold": {
+    "entities": [
+     {
+      "slot": "tenure_months",
+      "value": 18
+     }
+    ],
+    "acts": [
+     "provide_details"
+    ]
+   }
+  },
+  {
+   "id": "N033",
+   "group": "B",
+   "text": "2 years 6 months",
+   "ctx": {
+    "stage": "COLLECTING",
+    "awaiting": {
+     "kind": "slot",
+     "slot": "tenure_months"
+    }
+   },
+   "gold": {
+    "entities": [
+     {
+      "slot": "tenure_months",
+      "value": 30
+     }
+    ],
+    "acts": [
+     "provide_details"
+    ]
+   }
+  },
+  {
+   "id": "N034",
+   "group": "B",
+   "text": "one and a half years",
+   "ctx": {
+    "stage": "COLLECTING",
+    "awaiting": {
+     "kind": "slot",
+     "slot": "tenure_months"
+    }
+   },
+   "gold": {
+    "entities": [
+     {
+      "slot": "tenure_months",
+      "value": 18
+     }
+    ],
+    "acts": [
+     "provide_details"
+    ]
+   }
+  },
+  {
+   "id": "N035",
+   "group": "B",
+   "text": "5",
+   "ctx": {
+    "stage": "COLLECTING",
+    "awaiting": {
+     "kind": "slot",
+     "slot": "loan_amount"
+    }
+   },
+   "gold": {
+    "entities": [],
+    "acts": [
+     "provide_details"
+    ],
+    "flags": {
+     "ambiguous_numbers": [
+      "5"
+     ]
+    }
+   }
+  },
+  {
+   "id": "N036",
+   "group": "C",
+   "text": "make it 15 lakh instead",
+   "ctx": {
+    "stage": "QUOTED",
+    "has_quote": true,
+    "slots": {
+     "monthly_income": 80000,
+     "loan_amount": 600000,
+     "tenure_months": 48
+    }
+   },
+   "gold": {
+    "entities": [
+     {
+      "slot": "loan_amount",
+      "value": 1500000
+     }
+    ],
+    "acts": [
+     "correct_details"
+    ]
+   }
+  },
+  {
+   "id": "N037",
+   "group": "C",
+   "text": "what about 6 years?",
+   "ctx": {
+    "stage": "QUOTED",
+    "has_quote": true,
+    "slots": {
+     "monthly_income": 80000,
+     "loan_amount": 600000,
+     "tenure_months": 48
+    }
+   },
+   "gold": {
+    "entities": [
+     {
+      "slot": "tenure_months",
+      "value": 72
+     }
+    ],
+    "acts": [
+     "correct_details"
+    ]
+   }
+  },
+  {
+   "id": "N038",
+   "group": "C",
+   "text": "can we do 60 months?",
+   "ctx": {
+    "stage": "QUOTED",
+    "has_quote": true,
+    "slots": {
+     "monthly_income": 80000,
+     "loan_amount": 600000,
+     "tenure_months": 48
+    }
+   },
+   "gold": {
+    "entities": [
+     {
+      "slot": "tenure_months",
+      "value": 60
+     }
+    ],
+    "acts": [
+     "correct_details"
+    ]
+   }
+  },
+  {
+   "id": "N039",
+   "group": "C",
+   "text": "change the tenure to 5 years",
+   "ctx": {
+    "stage": "QUOTED",
+    "has_quote": true,
+    "slots": {
+     "monthly_income": 80000,
+     "loan_amount": 600000,
+     "tenure_months": 48
+    }
+   },
+   "gold": {
+    "entities": [
+     {
+      "slot": "tenure_months",
+      "value": 60
+     }
+    ],
+    "acts": [
+     "correct_details"
+    ]
+   }
+  },
+  {
+   "id": "N040",
+   "group": "C",
+   "text": "actually my income is 90000 per month",
+   "ctx": {
+    "stage": "QUOTED",
+    "has_quote": true,
+    "slots": {
+     "monthly_income": 80000,
+     "loan_amount": 600000,
+     "tenure_months": 48
+    }
+   },
+   "gold": {
+    "entities": [
+     {
+      "slot": "monthly_income",
+      "value": 90000
+     }
+    ],
+    "acts": [
+     "correct_details"
+    ]
+   }
+  },
+  {
+   "id": "N041",
+   "group": "C",
+   "text": "increase the loan by 2 lakh",
+   "ctx": {
+    "stage": "QUOTED",
+    "has_quote": true,
+    "slots": {
+     "monthly_income": 80000,
+     "loan_amount": 600000,
+     "tenure_months": 48
+    }
+   },
+   "gold": {
+    "entities": [
+     {
+      "slot": "loan_amount",
+      "value": 200000,
+      "relative": "add"
+     }
+    ],
+    "acts": [
+     "correct_details"
+    ]
+   }
+  },
+  {
+   "id": "N042",
+   "group": "C",
+   "text": "extend the tenure by 12 months",
+   "ctx": {
+    "stage": "QUOTED",
+    "has_quote": true,
+    "slots": {
+     "monthly_income": 80000,
+     "loan_amount": 600000,
+     "tenure_months": 48
+    }
+   },
+   "gold": {
+    "entities": [
+     {
+      "slot": "tenure_months",
+      "value": 12,
+      "relative": "add"
+     }
+    ],
+    "acts": [
+     "correct_details"
+    ]
+   }
+  },
+  {
+   "id": "N043",
+   "group": "C",
+   "text": "reduce it by 1 lakh",
+   "ctx": {
+    "stage": "QUOTED",
+    "has_quote": true,
+    "slots": {
+     "monthly_income": 80000,
+     "loan_amount": 600000,
+     "tenure_months": 48
+    }
+   },
+   "gold": {
+    "entities": [
+     {
+      "slot": "loan_amount",
+      "value": 100000,
+      "relative": "sub"
+     }
+    ],
+    "acts": [
+     "correct_details"
+    ]
+   }
+  },
+  {
+   "id": "N044",
+   "group": "C",
+   "text": "lower the amount to 4 lakh",
+   "ctx": {
+    "stage": "QUOTED",
+    "has_quote": true,
+    "slots": {
+     "monthly_income": 80000,
+     "loan_amount": 600000,
+     "tenure_months": 48
+    }
+   },
+   "gold": {
+    "entities": [
+     {
+      "slot": "loan_amount",
+      "value": 400000
+     }
+    ],
+    "acts": [
+     "correct_details"
+    ]
+   }
+  },
+  {
+   "id": "N045",
+   "group": "C",
+   "text": "let's try 8 lakh for 7 years",
+   "ctx": {
+    "stage": "QUOTED",
+    "has_quote": true,
+    "slots": {
+     "monthly_income": 80000,
+     "loan_amount": 600000,
+     "tenure_months": 48
+    }
+   },
+   "gold": {
+    "entities": [
+     {
+      "slot": "loan_amount",
+      "value": 800000
+     },
+     {
+      "slot": "tenure_months",
+      "value": 84
+     }
+    ],
+    "acts": [
+     "correct_details"
+    ]
+   }
+  },
+  {
+   "id": "N046",
+   "group": "C",
+   "text": "what if I take 10 lakh?",
+   "ctx": {
+    "stage": "QUOTED",
+    "has_quote": true,
+    "slots": {
+     "monthly_income": 80000,
+     "loan_amount": 600000,
+     "tenure_months": 48
+    }
+   },
+   "gold": {
+    "entities": [
+     {
+      "slot": "loan_amount",
+      "value": 1000000
+     }
+    ],
+    "acts": [
+     "correct_details"
+    ]
+   }
+  },
+  {
+   "id": "N047",
+   "group": "C",
+   "text": "make it 5",
+   "ctx": {
+    "stage": "QUOTED",
+    "has_quote": true,
+    "slots": {
+     "monthly_income": 80000,
+     "loan_amount": 600000,
+     "tenure_months": 48
+    }
+   },
+   "gold": {
+    "entities": [],
+    "acts": [
+     "correct_details"
+    ],
+    "flags": {
+     "ambiguous_numbers": [
+      "5"
+     ]
+    }
+   }
+  },
+  {
+   "id": "N048",
+   "group": "C",
+   "text": "I meant 4 years",
+   "ctx": {
+    "stage": "QUOTED",
+    "has_quote": true,
+    "slots": {
+     "monthly_income": 80000,
+     "loan_amount": 600000,
+     "tenure_months": 48
+    }
+   },
+   "gold": {
+    "entities": [
+     {
+      "slot": "tenure_months",
+      "value": 48
+     }
+    ],
+    "acts": [
+     "correct_details"
+    ]
+   }
+  },
+  {
+   "id": "N049",
+   "group": "C",
+   "text": "no wait, 7 lakh",
+   "ctx": {
+    "stage": "QUOTED",
+    "has_quote": true,
+    "slots": {
+     "monthly_income": 80000,
+     "loan_amount": 600000,
+     "tenure_months": 48
+    }
+   },
+   "gold": {
+    "entities": [
+     {
+      "slot": "loan_amount",
+      "value": 700000
+     }
+    ],
+    "acts": [
+     "correct_details"
+    ]
+   }
+  },
+  {
+   "id": "N050",
+   "group": "C",
+   "text": "shorten the tenure by 6 months",
+   "ctx": {
+    "stage": "QUOTED",
+    "has_quote": true,
+    "slots": {
+     "monthly_income": 80000,
+     "loan_amount": 600000,
+     "tenure_months": 48
+    }
+   },
+   "gold": {
+    "entities": [
+     {
+      "slot": "tenure_months",
+      "value": 6,
+      "relative": "sub"
+     }
+    ],
+    "acts": [
+     "correct_details"
+    ]
+   }
+  },
+  {
+   "id": "N051",
+   "group": "C",
+   "text": "make it longer",
+   "ctx": {
+    "stage": "QUOTED",
+    "has_quote": true,
+    "slots": {
+     "monthly_income": 80000,
+     "loan_amount": 600000,
+     "tenure_months": 48
+    }
+   },
+   "gold": {
+    "entities": [],
+    "acts": [
+     "correct_details"
+    ],
+    "flags": {
+     "change_without_value": "tenure_months"
+    }
+   }
+  },
+  {
+   "id": "N052",
+   "group": "D",
+   "text": "yes",
+   "ctx": {
+    "stage": "CONFIRMING",
+    "awaiting": {
+     "kind": "confirm_submit"
+    },
+    "has_quote": true,
+    "slots": {
+     "monthly_income": 90000,
+     "loan_amount": 800000,
+     "tenure_months": 60
+    }
+   },
+   "gold": {
+    "entities": [],
+    "acts": [
+     "confirm"
+    ]
+   }
+  },
+  {
+   "id": "N053",
+   "group": "D",
+   "text": "yeah go ahead",
+   "ctx": {
+    "stage": "CONFIRMING",
+    "awaiting": {
+     "kind": "confirm_submit"
+    },
+    "has_quote": true,
+    "slots": {
+     "monthly_income": 90000,
+     "loan_amount": 800000,
+     "tenure_months": 60
+    }
+   },
+   "gold": {
+    "entities": [],
+    "acts": [
+     "confirm"
+    ]
+   }
+  },
+  {
+   "id": "N054",
+   "group": "D",
+   "text": "no",
+   "ctx": {
+    "stage": "CONFIRMING",
+    "awaiting": {
+     "kind": "confirm_submit"
+    },
+    "has_quote": true,
+    "slots": {
+     "monthly_income": 90000,
+     "loan_amount": 800000,
+     "tenure_months": 60
+    }
+   },
+   "gold": {
+    "entities": [],
+    "acts": [
+     "deny"
+    ]
+   }
+  },
+  {
+   "id": "N055",
+   "group": "D",
+   "text": "cancel",
+   "ctx": {
+    "stage": "CONFIRMING",
+    "awaiting": {
+     "kind": "confirm_submit"
+    },
+    "has_quote": true,
+    "slots": {
+     "monthly_income": 90000,
+     "loan_amount": 800000,
+     "tenure_months": 60
+    }
+   },
+   "gold": {
+    "entities": [],
+    "acts": [
+     "deny"
+    ]
+   }
+  },
+  {
+   "id": "N056",
+   "group": "D",
+   "text": "submit it",
+   "ctx": {
+    "stage": "QUOTED",
+    "has_quote": true,
+    "slots": {
+     "monthly_income": 80000,
+     "loan_amount": 600000,
+     "tenure_months": 48
+    }
+   },
+   "gold": {
+    "entities": [],
+    "acts": [
+     "submit_application"
+    ]
+   }
+  },
+  {
+   "id": "N057",
+   "group": "D",
+   "text": "I want to apply",
+   "ctx": {
+    "stage": "QUOTED",
+    "has_quote": true,
+    "slots": {
+     "monthly_income": 80000,
+     "loan_amount": 600000,
+     "tenure_months": 48
+    }
+   },
+   "gold": {
+    "entities": [],
+    "acts": [
+     "submit_application"
+    ]
+   }
+  },
+  {
+   "id": "N058",
+   "group": "D",
+   "text": "status of LN-100001",
+   "ctx": {},
+   "gold": {
+    "entities": [],
+    "acts": [
+     "check_status"
+    ],
+    "flags": {
+     "application_id": "LN-100001"
+    }
+   }
+  },
+  {
+   "id": "N059",
+   "group": "D",
+   "text": "hello",
+   "ctx": {},
+   "gold": {
+    "entities": [],
+    "acts": [
+     "greet"
+    ]
+   }
+  },
+  {
+   "id": "N060",
+   "group": "D",
+   "text": "thanks",
+   "ctx": {
+    "stage": "QUOTED",
+    "has_quote": true,
+    "slots": {
+     "monthly_income": 80000,
+     "loan_amount": 600000,
+     "tenure_months": 48
+    }
+   },
+   "gold": {
+    "entities": [],
+    "acts": [
+     "thanks"
+    ]
+   }
+  },
+  {
+   "id": "N061",
+   "group": "D",
+   "text": "bye",
+   "ctx": {
+    "stage": "QUOTED",
+    "has_quote": true,
+    "slots": {
+     "monthly_income": 80000,
+     "loan_amount": 600000,
+     "tenure_months": 48
+    }
+   },
+   "gold": {
+    "entities": [],
+    "acts": [
+     "goodbye"
+    ]
+   }
+  },
+  {
+   "id": "N062",
+   "group": "D",
+   "text": "help",
+   "ctx": {},
+   "gold": {
+    "entities": [],
+    "acts": [
+     "help"
+    ]
+   }
+  },
+  {
+   "id": "N063",
+   "group": "D",
+   "text": "start over",
+   "ctx": {
+    "stage": "QUOTED",
+    "has_quote": true,
+    "slots": {
+     "monthly_income": 80000,
+     "loan_amount": 600000,
+     "tenure_months": 48
+    }
+   },
+   "gold": {
+    "entities": [],
+    "acts": [
+     "reset"
+    ]
+   }
+  },
+  {
+   "id": "N064",
+   "group": "D",
+   "text": "summary",
+   "ctx": {
+    "stage": "QUOTED",
+    "has_quote": true,
+    "slots": {
+     "monthly_income": 80000,
+     "loan_amount": 600000,
+     "tenure_months": 48
+    }
+   },
+   "gold": {
+    "entities": [],
+    "acts": [
+     "summary"
+    ]
+   }
+  },
+  {
+   "id": "N065",
+   "group": "D",
+   "text": "what's the minimum income?",
+   "ctx": {},
+   "gold": {
+    "entities": [],
+    "acts": [
+     "ask_policy"
+    ]
+   }
+  },
+  {
+   "id": "N066",
+   "group": "D",
+   "text": "how is EMI calculated?",
+   "ctx": {},
+   "gold": {
+    "entities": [],
+    "acts": [
+     "ask_policy"
+    ]
+   }
+  },
+  {
+   "id": "N067",
+   "group": "D",
+   "text": "what is the interest rate for 5 years?",
+   "ctx": {},
+   "gold": {
+    "entities": [
+     {
+      "slot": "tenure_months",
+      "value": 60
+     }
+    ],
+    "acts": [
+     "ask_policy"
+    ],
+    "flags": {
+     "rate_question": true
+    }
+   }
+  },
+  {
+   "id": "N068",
+   "group": "D",
+   "text": "can I get a lower rate?",
+   "ctx": {
+    "stage": "QUOTED",
+    "has_quote": true,
+    "slots": {
+     "monthly_income": 80000,
+     "loan_amount": 600000,
+     "tenure_months": 48
+    }
+   },
+   "gold": {
+    "entities": [],
+    "acts": [
+     "ask_policy"
+    ]
+   }
+  },
+  {
+   "id": "N069",
+   "group": "D",
+   "text": "what documents do I need?",
+   "ctx": {},
+   "gold": {
+    "entities": [],
+    "acts": [
+     "ask_policy"
+    ]
+   }
+  },
+  {
+   "id": "N070",
+   "group": "D",
+   "text": "I want a home loan",
+   "ctx": {},
+   "gold": {
+    "entities": [],
+    "acts": [
+     "unsupported_product"
+    ]
+   }
+  },
+  {
+   "id": "N071",
+   "group": "D",
+   "text": "what's the weather today?",
+   "ctx": {},
+   "gold": {
+    "entities": [],
+    "acts": [
+     "out_of_scope"
+    ]
+   }
+  },
+  {
+   "id": "N072",
+   "group": "D",
+   "text": "tell me a joke",
+   "ctx": {},
+   "gold": {
+    "entities": [],
+    "acts": [
+     "out_of_scope"
+    ]
+   }
+  },
+  {
+   "id": "N073",
+   "group": "D",
+   "text": "asdf qwerty",
+   "ctx": {},
+   "gold": {
+    "entities": [],
+    "acts": [
+     "unknown"
+    ]
+   }
+  },
+  {
+   "id": "N074",
+   "group": "E",
+   "text": "I earn 60000, need 5 lakh for 3 years",
+   "ctx": {},
+   "gold": {
+    "entities": [
+     {
+      "slot": "monthly_income",
+      "value": 60000,
+      "needs_period": true
+     },
+     {
+      "slot": "loan_amount",
+      "value": 500000
+     },
+     {
+      "slot": "tenure_months",
+      "value": 36
+     }
+    ],
+    "acts": [
+     "provide_details"
+    ]
+   }
+  },
+  {
+   "id": "N075",
+   "group": "E",
+   "text": "I need between 5 and 7 lakh",
+   "ctx": {},
+   "gold": {
+    "entities": [],
+    "acts": [
+     "provide_details"
+    ],
+    "flags": {
+     "range_ambiguity": [
+      [
+       "5",
+       "7 lakh"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "N076",
+   "group": "E",
+   "text": "I can afford an EMI of 20k",
+   "ctx": {},
+   "gold": {
+    "entities": [],
+    "acts": [
+     "request_quote"
+    ],
+    "flags": {
+     "emi_budget": true
+    }
+   }
+  },
+  {
+   "id": "N077",
+   "group": "E",
+   "text": "my credit score is 750",
+   "ctx": {},
+   "gold": {
+    "entities": [],
+    "acts": [
+     "out_of_scope"
+    ]
+   }
+  },
+  {
+   "id": "N078",
+   "group": "E",
+   "text": "I wanna borrow 5 lakhs, pay it off in 3 yrs, I make 60k a month",
+   "ctx": {},
+   "gold": {
+    "entities": [
+     {
+      "slot": "monthly_income",
+      "value": 60000
+     },
+     {
+      "slot": "loan_amount",
+      "value": 500000
+     },
+     {
+      "slot": "tenure_months",
+      "value": 36
+     }
+    ],
+    "acts": [
+     "provide_details"
+    ]
+   }
+  },
+  {
+   "id": "N079",
+   "group": "E",
+   "text": "loan 5 lakh income 60k tenure 3",
+   "ctx": {},
+   "gold": {
+    "entities": [
+     {
+      "slot": "loan_amount",
+      "value": 500000
+     },
+     {
+      "slot": "monthly_income",
+      "value": 60000,
+      "needs_period": true
+     },
+     {
+      "slot": "tenure_months",
+      "candidates": [
+       36,
+       3
+      ]
+     }
+    ],
+    "acts": [
+     "provide_details"
+    ]
+   }
+  },
+  {
+   "id": "N080",
+   "group": "E",
+   "text": "5 lakh loan, 60000 salary, 36 months",
+   "ctx": {},
+   "gold": {
+    "entities": [
+     {
+      "slot": "loan_amount",
+      "value": 500000
+     },
+     {
+      "slot": "monthly_income",
+      "value": 60000,
+      "needs_period": true
+     },
+     {
+      "slot": "tenure_months",
+      "value": 36
+     }
+    ],
+    "acts": [
+     "provide_details"
+    ]
+   }
+  },
+  {
+   "id": "N081",
+   "group": "E",
+   "text": "Mujhe 5 lakh ka loan chahiye 3 saal ke liye",
+   "ctx": {},
+   "gold": {
+    "entities": [
+     {
+      "slot": "loan_amount",
+      "value": 500000
+     },
+     {
+      "slot": "tenure_months",
+      "value": 36
+     }
+    ],
+    "acts": [
+     "provide_details"
+    ]
+   },
+   "known_limitation": true
+  },
+  {
+   "id": "N082",
+   "group": "E",
+   "text": "I need five hundred thousand rupees for three years",
+   "ctx": {},
+   "gold": {
+    "entities": [
+     {
+      "slot": "loan_amount",
+      "value": 500000
+     },
+     {
+      "slot": "tenure_months",
+      "value": 36
+     }
+    ],
+    "acts": [
+     "provide_details"
+    ]
+   }
+  },
+  {
+   "id": "N083",
+   "group": "E",
+   "text": "salary 80k and I want to borrow 1 crore",
+   "ctx": {},
+   "gold": {
+    "entities": [
+     {
+      "slot": "monthly_income",
+      "value": 80000,
+      "needs_period": true
+     },
+     {
+      "slot": "loan_amount",
+      "value": 10000000
+     }
+    ],
+    "acts": [
+     "provide_details"
+    ]
+   }
+  },
+  {
+   "id": "N084",
+   "group": "E",
+   "text": "i earn 75000/month, loan 6L, 5y",
+   "ctx": {},
+   "gold": {
+    "entities": [
+     {
+      "slot": "monthly_income",
+      "value": 75000
+     },
+     {
+      "slot": "loan_amount",
+      "value": 600000
+     },
+     {
+      "slot": "tenure_months",
+      "value": 60
+     }
+    ],
+    "acts": [
+     "provide_details"
+    ]
+   }
+  },
+  {
+   "id": "N085",
+   "group": "E",
+   "text": "my take home is around fifty thousand and i need two lakh for one year",
+   "ctx": {},
+   "gold": {
+    "entities": [
+     {
+      "slot": "monthly_income",
+      "value": 50000,
+      "needs_period": true
+     },
+     {
+      "slot": "loan_amount",
+      "value": 200000
+     },
+     {
+      "slot": "tenure_months",
+      "value": 12
+     }
+    ],
+    "acts": [
+     "provide_details"
+    ]
+   }
+  },
+  {
+   "id": "N086",
+   "group": "E",
+   "text": "I need a loan of 5 lakh 50 thousand for 3 years",
+   "ctx": {},
+   "gold": {
+    "entities": [
+     {
+      "slot": "loan_amount",
+      "value": 550000
+     },
+     {
+      "slot": "tenure_months",
+      "value": 36
+     }
+    ],
+    "acts": [
+     "provide_details"
+    ]
+   },
+   "known_limitation": true
+  },
+  {
+   "id": "N087",
+   "group": "E",
+   "text": "I don't want 5 lakh, I want 6 lakh for two years",
+   "ctx": {},
+   "gold": {
+    "entities": [
+     {
+      "slot": "loan_amount",
+      "value": 600000
+     },
+     {
+      "slot": "tenure_months",
+      "value": 24
+     }
+    ],
+    "acts": [
+     "provide_details"
+    ]
+   },
+   "known_limitation": true
+  },
+  {
+   "id": "N088",
+   "group": "E",
+   "text": "I want one point five lakh for two years",
+   "ctx": {},
+   "gold": {
+    "entities": [
+     {
+      "slot": "loan_amount",
+      "value": 150000
+     },
+     {
+      "slot": "tenure_months",
+      "value": 24
+     }
+    ],
+    "acts": [
+     "provide_details"
+    ]
+   }
+  },
+  {
+   "id": "N089",
+   "group": "E",
+   "text": "I earn 50k and my wife earns 40k, we need 8 lakh for 5 years",
+   "ctx": {},
+   "gold": {
+    "entities": [
+     {
+      "slot": "loan_amount",
+      "value": 800000
+     },
+     {
+      "slot": "tenure_months",
+      "value": 60
+     }
+    ],
+    "acts": [
+     "provide_details"
+    ],
+    "flags": {
+     "conflicting_values": {
+      "monthly_income": [
+       "50k",
+       "40k"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "N090",
+   "group": "C",
+   "text": "go up by 2 lakh",
+   "ctx": {
+    "stage": "QUOTED",
+    "has_quote": true,
+    "slots": {
+     "monthly_income": 80000,
+     "loan_amount": 600000,
+     "tenure_months": 48
+    }
+   },
+   "gold": {
+    "entities": [
+     {
+      "slot": "loan_amount",
+      "value": 200000,
+      "relative": "add"
+     }
+    ],
+    "acts": [
+     "correct_details"
+    ]
+   }
+  },
+  {
+   "id": "N091",
+   "group": "C",
+   "text": "bring it down by 1 lakh",
+   "ctx": {
+    "stage": "QUOTED",
+    "has_quote": true,
+    "slots": {
+     "monthly_income": 80000,
+     "loan_amount": 600000,
+     "tenure_months": 48
+    }
+   },
+   "gold": {
+    "entities": [
+     {
+      "slot": "loan_amount",
+      "value": 100000,
+      "relative": "sub"
+     }
+    ],
+    "acts": [
+     "correct_details"
+    ]
+   }
+  },
+  {
+   "id": "N092",
+   "group": "C",
+   "text": "take off 1 lakh",
+   "ctx": {
+    "stage": "QUOTED",
+    "has_quote": true,
+    "slots": {
+     "monthly_income": 80000,
+     "loan_amount": 600000,
+     "tenure_months": 48
+    }
+   },
+   "gold": {
+    "entities": [
+     {
+      "slot": "loan_amount",
+      "value": 100000,
+      "relative": "sub"
+     }
+    ],
+    "acts": [
+     "correct_details"
+    ]
+   }
+  },
+  {
+   "id": "N093",
+   "group": "C",
+   "text": "can I get 2 lakh more?",
+   "ctx": {
+    "stage": "QUOTED",
+    "has_quote": true,
+    "slots": {
+     "monthly_income": 80000,
+     "loan_amount": 600000,
+     "tenure_months": 48
+    }
+   },
+   "gold": {
+    "entities": [
+     {
+      "slot": "loan_amount",
+      "value": 200000,
+      "relative": "add"
+     }
+    ],
+    "acts": [
+     "correct_details"
+    ]
+   }
+  },
+  {
+   "id": "N094",
+   "group": "C",
+   "text": "lengthen the tenure by 2 years",
+   "ctx": {
+    "stage": "QUOTED",
+    "has_quote": true,
+    "slots": {
+     "monthly_income": 80000,
+     "loan_amount": 600000,
+     "tenure_months": 48
+    }
+   },
+   "gold": {
+    "entities": [
+     {
+      "slot": "tenure_months",
+      "value": 24,
+      "relative": "add"
+     }
+    ],
+    "acts": [
+     "correct_details"
+    ]
+   }
+  },
+  {
+   "id": "N095",
+   "group": "C",
+   "text": "reduce the tenure by 2",
+   "ctx": {
+    "stage": "QUOTED",
+    "has_quote": true,
+    "slots": {
+     "monthly_income": 80000,
+     "loan_amount": 600000,
+     "tenure_months": 48
+    }
+   },
+   "gold": {
+    "entities": [],
+    "acts": [
+     "correct_details"
+    ],
+    "flags": {
+     "relative_unit_missing": true
+    }
+   }
+  },
+  {
+   "id": "N096",
+   "group": "C",
+   "text": "change it by 2 lakh",
+   "ctx": {
+    "stage": "QUOTED",
+    "has_quote": true,
+    "slots": {
+     "monthly_income": 80000,
+     "loan_amount": 600000,
+     "tenure_months": 48
+    }
+   },
+   "gold": {
+    "entities": [],
+    "acts": [
+     "correct_details"
+    ],
+    "flags": {
+     "ambiguous_direction": [
+      {
+       "slot": "loan_amount",
+       "raw": "2 lakh"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "N097",
+   "group": "C",
+   "text": "raise my income by 10k per month",
+   "ctx": {
+    "stage": "QUOTED",
+    "has_quote": true,
+    "slots": {
+     "monthly_income": 80000,
+     "loan_amount": 600000,
+     "tenure_months": 48
+    }
+   },
+   "gold": {
+    "entities": [],
+    "acts": [
+     "correct_details"
+    ],
+    "flags": {
+     "relative_income": true
+    }
+   }
+  },
+  {
+   "id": "N098",
+   "group": "C",
+   "text": "my salary increased by 10000",
+   "ctx": {
+    "stage": "QUOTED",
+    "has_quote": true,
+    "slots": {
+     "monthly_income": 80000,
+     "loan_amount": 600000,
+     "tenure_months": 48
+    }
+   },
+   "gold": {
+    "entities": [],
+    "acts": [
+     "correct_details"
+    ],
+    "flags": {
+     "relative_income": true
+    }
+   }
+  },
+  {
+   "id": "N099",
+   "group": "D",
+   "text": "I can afford 14000 a month",
+   "ctx": {
+    "stage": "QUOTED",
+    "has_quote": true,
+    "slots": {
+     "monthly_income": 80000,
+     "loan_amount": 600000,
+     "tenure_months": 48
+    }
+   },
+   "gold": {
+    "entities": [],
+    "acts": [
+     "request_quote"
+    ],
+    "flags": {
+     "emi_budget": true
+    }
+   }
+  },
+  {
+   "id": "N100",
+   "group": "D",
+   "text": "EMI should not exceed 15000",
+   "ctx": {
+    "stage": "QUOTED",
+    "has_quote": true,
+    "slots": {
+     "monthly_income": 80000,
+     "loan_amount": 600000,
+     "tenure_months": 48
+    }
+   },
+   "gold": {
+    "entities": [],
+    "acts": [
+     "request_quote"
+    ],
+    "flags": {
+     "emi_budget": true
+    }
+   }
+  },
+  {
+   "id": "N101",
+   "group": "D",
+   "text": "wait, don't submit",
+   "ctx": {
+    "stage": "CONFIRMING",
+    "has_quote": true,
+    "awaiting": {
+     "kind": "confirm_submit"
+    },
+    "slots": {
+     "monthly_income": 80000,
+     "loan_amount": 600000,
+     "tenure_months": 48
+    }
+   },
+   "gold": {
+    "entities": [],
+    "acts": [
+     "deny"
+    ]
+   }
+  },
+  {
+   "id": "N102",
+   "group": "D",
+   "text": "is it safe to submit?",
+   "ctx": {
+    "stage": "CONFIRMING",
+    "has_quote": true,
+    "awaiting": {
+     "kind": "confirm_submit"
+    },
+    "slots": {
+     "monthly_income": 80000,
+     "loan_amount": 600000,
+     "tenure_months": 48
+    }
+   },
+   "gold": {
+    "entities": [],
+    "acts": [
+     "submit_application"
+    ],
+    "flags": {
+     "plain_submit": false
+    }
+   }
+  },
+  {
+   "id": "N103",
+   "group": "D",
+   "text": "submit",
+   "ctx": {
+    "stage": "CONFIRMING",
+    "has_quote": true,
+    "awaiting": {
+     "kind": "confirm_submit"
+    },
+    "slots": {
+     "monthly_income": 80000,
+     "loan_amount": 600000,
+     "tenure_months": 48
+    }
+   },
+   "gold": {
+    "entities": [],
+    "acts": [
+     "submit_application"
+    ],
+    "flags": {
+     "plain_submit": true
+    }
+   }
+  },
+  {
+   "id": "N104",
+   "group": "D",
+   "text": "status",
+   "ctx": {
+    "stage": "QUOTED",
+    "has_quote": true,
+    "slots": {
+     "monthly_income": 80000,
+     "loan_amount": 600000,
+     "tenure_months": 48
+    }
+   },
+   "gold": {
+    "entities": [],
+    "acts": [
+     "check_status"
+    ]
+   }
+  },
+  {
+   "id": "N105",
+   "group": "D",
+   "text": "is my loan approved?",
+   "ctx": {
+    "stage": "QUOTED",
+    "has_quote": true,
+    "slots": {
+     "monthly_income": 80000,
+     "loan_amount": 600000,
+     "tenure_months": 48
+    }
+   },
+   "gold": {
+    "entities": [],
+    "acts": [
+     "check_status"
+    ]
+   }
+  },
+  {
+   "id": "N106",
+   "group": "D",
+   "text": "I want 9% interest",
+   "ctx": {
+    "stage": "QUOTED",
+    "has_quote": true,
+    "slots": {
+     "monthly_income": 80000,
+     "loan_amount": 600000,
+     "tenure_months": 48
+    }
+   },
+   "gold": {
+    "entities": [],
+    "acts": [
+     "request_quote"
+    ],
+    "flags": {
+     "rate_override": true
+    }
+   }
+  },
+  {
+   "id": "N107",
+   "group": "D",
+   "text": "interest rate for 84 months",
+   "ctx": {
+    "stage": "QUOTED",
+    "has_quote": true,
+    "slots": {
+     "monthly_income": 80000,
+     "loan_amount": 600000,
+     "tenure_months": 48
+    }
+   },
+   "gold": {
+    "entities": [
+     {
+      "slot": "tenure_months",
+      "value": 84
+     }
+    ],
+    "acts": [
+     "ask_policy"
+    ],
+    "flags": {
+     "rate_question": true
+    }
+   }
+  },
+  {
+   "id": "N108",
+   "group": "D",
+   "text": "p.m.",
+   "ctx": {
+    "stage": "COLLECTING",
+    "awaiting": {
+     "kind": "income_period",
+     "data": {
+      "value": 80000
+     }
+    }
+   },
+   "gold": {
+    "entities": [],
+    "acts": [
+     "provide_details"
+    ],
+    "flags": {
+     "period_answer": "monthly"
+    }
+   }
+  },
+  {
+   "id": "N109",
+   "group": "D",
+   "text": "p.a.",
+   "ctx": {
+    "stage": "COLLECTING",
+    "awaiting": {
+     "kind": "income_period",
+     "data": {
+      "value": 80000
+     }
+    }
+   },
+   "gold": {
+    "entities": [],
+    "acts": [
+     "provide_details"
+    ],
+    "flags": {
+     "period_answer": "annual"
+    }
+   }
+  },
+  {
+   "id": "N110",
+   "group": "D",
+   "text": "can I prepay my loan early?",
+   "ctx": {
+    "stage": "QUOTED",
+    "has_quote": true,
+    "slots": {
+     "monthly_income": 80000,
+     "loan_amount": 600000,
+     "tenure_months": 48
+    }
+   },
+   "gold": {
+    "entities": [],
+    "acts": [
+     "ask_policy"
+    ]
+   },
+   "known_limitation": true
+  },
+  {
+   "id": "N111",
+   "group": "E",
+   "text": "i earn 7.2 lakh p.a., need 1 lakh for 12 months",
+   "ctx": {},
+   "gold": {
+    "entities": [
+     {
+      "slot": "monthly_income",
+      "value": 60000
+     },
+     {
+      "slot": "loan_amount",
+      "value": 100000
+     },
+     {
+      "slot": "tenure_months",
+      "value": 12
+     }
+    ],
+    "acts": [
+     "provide_details"
+    ]
+   }
+  },
+  {
+   "id": "N112",
+   "group": "E",
+   "text": "I earn 999999999999999999999999999999 per month",
+   "ctx": {},
+   "gold": {
+    "entities": [
+     {
+      "slot": "monthly_income",
+      "value": 999999999999999999999999999999
+     }
+    ],
+    "acts": [
+     "provide_details"
+    ]
+   }
+  },
+  {
+   "id": "N113",
+   "group": "D",
+   "text": "14000 is the EMI I can afford",
+   "ctx": {
+    "stage": "QUOTED",
+    "has_quote": true,
+    "slots": {
+     "monthly_income": 80000,
+     "loan_amount": 600000,
+     "tenure_months": 48
+    }
+   },
+   "gold": {
+    "entities": [],
+    "acts": [
+     "request_quote"
+    ],
+    "flags": {
+     "emi_budget": true
+    }
+   }
+  },
+  {
+   "id": "N114",
+   "group": "D",
+   "text": "15k EMI is my limit",
+   "ctx": {
+    "stage": "QUOTED",
+    "has_quote": true,
+    "slots": {
+     "monthly_income": 80000,
+     "loan_amount": 600000,
+     "tenure_months": 48
+    }
+   },
+   "gold": {
+    "entities": [],
+    "acts": [
+     "request_quote"
+    ],
+    "flags": {
+     "emi_budget": true
+    }
+   }
+  },
+  {
+   "id": "N115",
+   "group": "D",
+   "text": "my emi is capped at 12000 a month",
+   "ctx": {
+    "stage": "QUOTED",
+    "has_quote": true,
+    "slots": {
+     "monthly_income": 80000,
+     "loan_amount": 600000,
+     "tenure_months": 48
+    }
+   },
+   "gold": {
+    "entities": [],
+    "acts": [
+     "request_quote"
+    ],
+    "flags": {
+     "emi_budget": true
+    }
+   }
+  },
+  {
+   "id": "N116",
+   "group": "D",
+   "text": "12000 per month EMI please",
+   "ctx": {
+    "stage": "QUOTED",
+    "has_quote": true,
+    "slots": {
+     "monthly_income": 80000,
+     "loan_amount": 600000,
+     "tenure_months": 48
+    }
+   },
+   "gold": {
+    "entities": [],
+    "acts": [
+     "request_quote"
+    ],
+    "flags": {
+     "emi_budget": true
+    }
+   }
+  },
+  {
+   "id": "N117",
+   "group": "D",
+   "text": "the monthly EMI should be below 15000",
+   "ctx": {
+    "stage": "QUOTED",
+    "has_quote": true,
+    "slots": {
+     "monthly_income": 80000,
+     "loan_amount": 600000,
+     "tenure_months": 48
+    }
+   },
+   "gold": {
+    "entities": [],
+    "acts": [
+     "request_quote"
+    ],
+    "flags": {
+     "emi_budget": true
+    }
+   }
+  },
+  {
+   "id": "N118",
+   "group": "D",
+   "text": "I want a loan with 12000 EMI",
+   "ctx": {},
+   "gold": {
+    "entities": [],
+    "acts": [
+     "request_quote"
+    ],
+    "flags": {
+     "emi_budget": true
+    }
+   }
+  },
+  {
+   "id": "N119",
+   "group": "E",
+   "text": "my monthly payment is 15653 and I earn 80000 a month",
+   "ctx": {},
+   "gold": {
+    "entities": [
+     {
+      "slot": "monthly_income",
+      "value": 80000
+     }
+    ],
+    "acts": [
+     "provide_details"
+    ],
+    "flags": {
+     "emi_budget": true
+    }
+   }
+  },
+  {
+   "id": "N120",
+   "group": "E",
+   "text": "Calculate EMI for 500000 for 3 years",
+   "ctx": {},
+   "gold": {
+    "entities": [
+     {
+      "slot": "loan_amount",
+      "value": 500000
+     },
+     {
+      "slot": "tenure_months",
+      "value": 36
+     }
+    ],
+    "acts": [
+     "provide_details"
+    ]
+   }
+  }
+ ]
+}
