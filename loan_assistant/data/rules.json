@@ -1,0 +1,29 @@
+{
+  "_meta": {
+    "title": "Sample loan rules for the Loan EMI & Eligibility Assistant",
+    "version": "1.0",
+    "disclaimer": "SYNTHETIC DATA. These rules were invented for a university assignment. They are not the policy of any real bank or lender."
+  },
+  "product": {
+    "id": "SAMPLE-PL",
+    "name": "Sample Personal Loan",
+    "currency": "INR"
+  },
+  "limits": {
+    "loan_amount": {"rule_id": "R-AMT-01", "min": 50000, "max": 2500000},
+    "tenure_months": {"rule_id": "R-TEN-01", "min": 12, "max": 84},
+    "monthly_income_plausible": {"rule_id": "R-INC-00", "min": 1000, "max": 10000000, "period_check_above": 1000000}
+  },
+  "eligibility": {
+    "min_monthly_income": {"rule_id": "R-INC-01", "value": 25000},
+    "max_emi_to_income_ratio": {"rule_id": "R-FOIR-01", "value": "0.40"}
+  },
+  "rate_card": {
+    "rule_id": "R-RATE-01",
+    "slabs": [
+      {"slab_id": "RC-1", "min_months": 12, "max_months": 24, "annual_rate_pct": "10.50"},
+      {"slab_id": "RC-2", "min_months": 25, "max_months": 48, "annual_rate_pct": "11.50"},
+      {"slab_id": "RC-3", "min_months": 49, "max_months": 84, "annual_rate_pct": "12.50"}
+    ]
+  }
+}
