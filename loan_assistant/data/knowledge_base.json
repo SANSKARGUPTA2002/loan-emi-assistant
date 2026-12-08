@@ -1,0 +1,65 @@
+{
+  "_meta": "SYNTHETIC policy sheet used by the retrieval component. Placeholders such as {amount_min} are filled from rules.json when the knowledge base is loaded, so numbers can never drift from the rules the engine actually applies.",
+  "passages": [
+    {
+      "id": "KB-PROD-01",
+      "title": "Product overview",
+      "text": "The {product_name} is a synthetic product used by this assistant. It offers loans from {amount_min} to {amount_max} for {tenure_min} to {tenure_max} months. All figures are invented for a university assignment; no real lender is involved.",
+      "keywords": ["product", "loan", "personal loan", "offer", "available", "types", "overview", "what loans", "which loans"]
+    },
+    {
+      "id": "R-AMT-01",
+      "title": "Loan amount limits",
+      "text": "The loan amount must be between {amount_min} and {amount_max}.",
+      "keywords": ["maximum loan", "minimum loan", "loan amount", "how much can i borrow", "highest amount", "lowest amount", "amount limit", "borrow", "max loan", "min loan", "maximum amount", "minimum amount"]
+    },
+    {
+      "id": "R-TEN-01",
+      "title": "Tenure limits",
+      "text": "The tenure must be between {tenure_min} and {tenure_max} months ({tenure_min_years} to {tenure_max_years} years).",
+      "keywords": ["tenure", "term", "duration", "repayment period", "how long", "months", "years", "maximum tenure", "minimum tenure", "repay"]
+    },
+    {
+      "id": "R-INC-01",
+      "title": "Minimum income",
+      "text": "Applicants need a gross monthly income of at least {income_min}. Changing the loan amount or tenure cannot offset an income below this minimum.",
+      "keywords": ["minimum income", "salary", "income requirement", "earn", "income", "minimum salary", "required income", "how much income", "monthly income"]
+    },
+    {
+      "id": "R-FOIR-01",
+      "title": "EMI-to-income limit",
+      "text": "The monthly EMI must not exceed {foir_pct} of gross monthly income. If a quote breaks this limit the assistant shows the largest amount that fits for the same tenure and the shortest tenure that fits for the same amount.",
+      "keywords": ["emi limit", "emi to income", "foir", "fixed obligation", "ratio", "emi cap", "affordability", "how much emi", "income ratio", "emi percentage", "emi limit"]
+    },
+    {
+      "id": "R-RATE-01",
+      "title": "Interest rate card",
+      "text": "The annual interest rate depends only on the tenure: {rate_table}. The rate is looked up from this card; it cannot be negotiated or overridden in this assistant.",
+      "keywords": ["interest", "rate", "roi", "rate of interest", "interest rate", "percent", "slab", "rate card", "pricing", "how much interest"]
+    },
+    {
+      "id": "M-EMI-01",
+      "title": "How the EMI is calculated",
+      "text": "EMI = P × r × (1+r)^n ÷ ((1+r)^n − 1), where P is the loan amount, r is the monthly rate (annual rate ÷ 12 ÷ 100) and n is the tenure in months. Total payable = EMI × n and total interest = total payable − P. EMIs are rounded to the nearest rupee.",
+      "keywords": ["emi", "formula", "calculated", "calculation", "how is emi", "how emi", "compute emi", "equated monthly installment", "installment", "instalment", "total interest", "total payable", "reducing balance"]
+    },
+    {
+      "id": "M-ELIG-01",
+      "title": "How eligibility is decided",
+      "text": "A quote is ELIGIBLE only if all four rules pass: R-AMT-01 (amount limits), R-TEN-01 (tenure limits), R-INC-01 (minimum income) and R-FOIR-01 (EMI-to-income limit). Each answer cites the rule IDs that were checked.",
+      "keywords": ["eligibility", "eligible", "qualify", "criteria", "how decided", "checks", "rules", "conditions", "requirements", "approval", "criterion"]
+    },
+    {
+      "id": "M-APPLY-01",
+      "title": "What 'submit' does",
+      "text": "Submitting creates an application record in the mock bank system and returns an application ID of the form LN-nnnnnn. It happens only after you explicitly confirm, and only for eligible quotes. It is a simulation: nothing is sent to a real bank. You can check an application later with its ID.",
+      "keywords": ["submit", "apply", "application", "how to apply", "application id", "status", "track", "what happens", "after applying", "mock"]
+    },
+    {
+      "id": "M-SCOPE-01",
+      "title": "What is not covered",
+      "text": "This assistant only covers EMI and eligibility for the {product_name}. It does not give credit-score advice, list required documents, approve loans, or handle home, car, education, gold or business loans.",
+      "keywords": ["documents", "credit score", "cibil", "home loan", "car loan", "education loan", "gold loan", "business loan", "not covered", "scope", "can you", "limitations", "kyc", "paperwork"]
+    }
+  ]
+}

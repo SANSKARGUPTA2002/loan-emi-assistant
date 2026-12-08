@@ -1,0 +1,38 @@
+{
+  "_meta": "SYNTHETIC pre-existing applications used only so the status-lookup tool has records to find. They describe no real person.",
+  "applications": [
+    {
+      "application_id": "LN-100001",
+      "request_id": "seed:100001",
+      "monthly_income": 60000,
+      "loan_amount": 400000,
+      "tenure_months": 36,
+      "annual_rate_pct": "11.50",
+      "emi": 13190,
+      "status": "SUBMITTED",
+      "created_at": "2026-11-02T10:15:00"
+    },
+    {
+      "application_id": "LN-100002",
+      "request_id": "seed:100002",
+      "monthly_income": 95000,
+      "loan_amount": 1200000,
+      "tenure_months": 60,
+      "annual_rate_pct": "12.50",
+      "emi": 26998,
+      "status": "UNDER_REVIEW",
+      "created_at": "2026-11-09T14:40:00"
+    },
+    {
+      "application_id": "LN-100003",
+      "request_id": "seed:100003",
+      "monthly_income": 45000,
+      "loan_amount": 150000,
+      "tenure_months": 18,
+      "annual_rate_pct": "10.50",
+      "emi": 9043,
+      "status": "PRE_APPROVED",
+      "created_at": "2026-11-16T09:05:00"
+    }
+  ]
+}
