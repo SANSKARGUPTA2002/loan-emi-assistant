@@ -242,13 +242,15 @@ The group has three members and the code base has four technical modules, so San
 | Vashishtha Jhunjunwala | 2025AA05573 | Module 3 – back-end services, rules, tool layer | `backend/*`, `tools.py`, `tests/test_backend.py` |
 | Akanksha Bhalla | 2025AA05221 | Module 4 – responses, interfaces, scenario harness | `nlg.py`, `cli.py`, `server.py`, `scenarios.py` |
 
-Video: [Microsoft Stream link] · Report: [link or file] · Phase I tag: `assignment-1`
+Video (Microsoft Stream) and technical report: linked in the Phase I submission · Phase I tag: `assignment-1`
 
 ## 12. AI assistance disclosure
 
 The first implementation, tests, scripts, documentation and diagrams in this repository were drafted with the help of
 **Claude Code (Anthropic, model `claude-sonnet-5-5`)** under the group's direction, and executed and checked with the
-test tooling described above. [Group: add here what each member reviewed, ran, changed and can explain.] Every member is
+test tooling described above. Sanskar Gupta (Modules 1 and 2), Vashishtha Jhunjunwala (Module 3) and Akanksha Bhalla (Module 4) each
+uploaded the files of their own module(s) to this repository from their own GitHub account, ran the tests and demonstrations of their
+module(s), and explain and run them in the video. Every member is
 responsible for being able to explain, run and defend the module credited to them.
 
 A second, separate AI agent was used as an **independent QA tester**. It was told to drive the assistant through its Python interface the
@@ -256,7 +258,7 @@ way many different users would (about 630 conversations, with and without simula
 change the repository; it was not prevented from reading the source. It reported 15 defects (consent gate, reset replay, relative
 phrasings, EMI budgets, very large numbers, …) and found no arithmetic error. They are listed as DEF-11 … DEF-25 in the report; each was
 reproduced, fixed and pinned in `tests/test_regressions.py`. This review was done by an AI agent, not by human testers.
-[Group: state which of these you re-ran yourselves.]
+We re-ran the full test suite ourselves, which includes `tests/test_regressions.py` (one test class per defect DEF-11 … DEF-25).
 
 ## 13. References
 
